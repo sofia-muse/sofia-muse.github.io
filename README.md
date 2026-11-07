@@ -1,5 +1,13 @@
 # Sofia Museichuk — multilingual portfolio
 
+## Current status · 7 November 2026
+
+**Live portfolio:** [Open the website](https://sofia-muse.github.io/). The English home page loaded successfully on GitHub Pages. This is not a Vercel deployment. [Ukrainian](https://sofia-muse.github.io/uk/) · [Russian](https://sofia-muse.github.io/ru/) · [Hebrew](https://sofia-muse.github.io/he/). Privacy and accessibility documents remain drafts, as described below.
+
+![Live GitHub Pages portfolio](docs/screenshots/portfolio-live.jpg)
+
+Captures from 7 November 2026; existing portfolio captures are explicitly labeled above.
+
 Static HTML, CSS and JavaScript, with a Python generator. No framework migration, backend form service, paid API or analytics.
 
 ## Run locally

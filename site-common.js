@@ -9,6 +9,9 @@
  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const target=document.getElementById(a.hash.slice(1));for(let node=target;node;node=node.parentElement)if(node.tagName==='DETAILS')node.open=true;}));
  const deferred=document.querySelectorAll('[data-defer-art]');
  if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.dataset.assetReady='true';observer.unobserve(entry.target);}}),{rootMargin:'300px'});deferred.forEach(el=>observer.observe(el));}else deferred.forEach(el=>el.dataset.assetReady='true');
- const progress=document.querySelector('.reading-progress');function update(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.transform=`scaleX(${max>0?scrollY/max:0})`;}
- addEventListener('scroll',update,{passive:true});update();
+ const progress=document.querySelector('.reading-progress');
+ if(progress){
+  function update(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.transform=`scaleX(${max>0?scrollY/max:0})`;}
+  addEventListener('scroll',update,{passive:true});update();
+ }
 })();

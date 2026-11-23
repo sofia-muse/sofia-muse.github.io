@@ -1,5 +1,43 @@
 [
   {
+    "route": "/projects/",
+    "template": "pages/projects-index.en.html",
+    "title": "Projects · Sofia Museichuk",
+    "description": "Full-stack apps, developer tools and commercial .NET delivery.",
+    "features": [
+      "primary",
+      "gallery",
+      "desk",
+      "guide",
+      "story"
+    ]
+  },
+  {
+    "route": "/about/",
+    "template": "pages/about-index.en.html",
+    "title": "About Sofia · Sofia Museichuk",
+    "description": "I’m Sofia, a full-stack developer in Tel Aviv. I care about what happens between a business requirement and the person using the result.",
+    "features": [
+      "primary",
+      "bench",
+      "guide",
+      "city",
+      "story"
+    ]
+  },
+  {
+    "route": "/contact/",
+    "template": "pages/contact-index.en.html",
+    "title": "Contact Sofia · Sofia Museichuk",
+    "description": "A short description is enough to start. No technical specification needed.",
+    "features": [
+      "primary",
+      "freelance",
+      "guide",
+      "story"
+    ]
+  },
+  {
     "route": "/projects/client-dashboard/",
     "template": "pages/client-dashboard.en.html",
     "title": "Modernizing a client back office · Sofia Museichuk",
@@ -11,7 +49,7 @@
   {
     "route": "/projects/insurance-api/",
     "template": "pages/insurance-api.en.html",
-    "title": "Insurance Management API · Sofia Museichuk",
+    "title": "CoverDesk & Insurance API · Sofia Museichuk",
     "description": "Business rules and predictable writes in a personal .NET API.",
     "features": [
       "insurance"
@@ -30,7 +68,16 @@
     "route": "/projects/life-rpg/",
     "template": "pages/life-rpg.en.html",
     "title": "Life RPG · Sofia Museichuk",
-    "description": "A habit-building app with character creation, quests and visible progress.",
+    "description": "Full-stack habit RPG with offline-first state, server-validated progression and a live browser demo.",
+    "features": [
+      "gallery"
+    ]
+  },
+  {
+    "route": "/projects/mikhtav/",
+    "template": "pages/mikhtav.en.html",
+    "title": "Mikhtav · Sofia Museichuk",
+    "description": "Official letters, explained in a language you can follow.",
     "features": [
       "gallery"
     ]

@@ -9,6 +9,8 @@
  const content=document.getElementById('brief-content');
  const email=document.getElementById('brief-email');
  const status=document.getElementById('enquiry-status');
+ const initialService=new URLSearchParams(window.location.search).get('service');
+ if(initialService&&[...service.options].some(option=>option.value===initialService))service.value=initialService;
  function prepare(){
   brief.setCustomValidity(brief.value.trim()?'':t('Please describe the task.'));
   if(!form.reportValidity())return null;

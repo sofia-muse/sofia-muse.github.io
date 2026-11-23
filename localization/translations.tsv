@@ -17,8 +17,8 @@ Data & reliability|Данные и надёжность|נתונים ואמינ�
 The human interface|Интерфейс для человека|הממשק האנושי
 END-TO-END FEATURE OWNERSHIP|ОТ ТРЕБОВАНИЯ ДО ГОТОВОЙ ФУНКЦИИ|אחריות על פיצ׳רים מקצה לקצה
 01 / SELECTED WORK|01 / ИЗБРАННЫЕ ПРОЕКТЫ|01 / פרויקטים נבחרים
-Systems I’ve|Системы, которые я|מערכות שעזרתי
-improved.|улучшила.|לשפר.
+Systems I’ve|Системы, которые я|פרויקטים
+improved.|улучшила.|שפיתחתי.
 Legacy modernization, production integrations and a personal .NET API.|Модернизация старых систем, интеграции в продакшене и собственный API на .NET.|מודרניזציה של מערכות ותיקות, אינטגרציות בסביבת ייצור ופרויקט API אישי ב־.NET.
 CLIENT PROJECT / INDEPENDENT DEVELOPMENT|КЛИЕНТСКИЙ ПРОЕКТ / САМОСТОЯТЕЛЬНАЯ РАЗРАБОТКА|פרויקט ללקוח / פיתוח עצמאי
 Modernizing a|Новая жизнь|מודרניזציה של
@@ -119,16 +119,14 @@ A clearer interface was one part of the dashboard. Behind it, I rewrote stored p
 I also replaced manual changes with automatic functionality and optimized jobs and migrations. The purpose was a more responsive tool that was easier for clients to work with.|Также заменила ручные изменения автоматическими функциями и оптимизировала задачи и миграции. Цель — более отзывчивый инструмент, с которым клиентам проще работать.|החלפתי גם שינויים ידניים בפונקציונליות אוטומטית וייעלתי משימות ומיגרציות. המטרה הייתה כלי מגיב יותר ונוח יותר לעבודה עבור הלקוחות.
 The client wanted to buy the entire dashboard, even though a purchase had not been in the original plan. That response made this project especially meaningful to me.|Клиент захотел купить весь дашборд, хотя изначально покупка не планировалась. Эта реакция сделала проект особенно значимым для меня.|הלקוח רצה לרכוש את הדשבורד כולו, אף שרכישה לא הייתה בתוכנית המקורית. התגובה הזו הפכה את הפרויקט למשמעותי במיוחד עבורי.
 03 / ABOUT|03 / ОБО МНЕ|03 / עליי
-An engineer.|Разработчик.|מפתחת.
-A human perspective.|С человеческим взглядом.|עם נקודת מבט אנושית.
 Art after dark.|Искусство после заката.|אמנות אחרי החשכה.
 Clarity in the code.|Ясность в коде.|בהירות בקוד.
-I’m Sofia, a full-stack developer in Tel Aviv. I care about what happens between a business requirement and the person using the result.|Я София, full-stack разработчик из Тель-Авива. Мне важно всё, что происходит между бизнес-требованием и человеком, который пользуется результатом.|אני סופיה, מפתחת Full-stack בתל אביב. חשוב לי מה שקורה בין הדרישה העסקית לבין האדם שמשתמש בתוצאה.
-At eWave Online, I owned features across public-sector, financial-services and enterprise web projects — from requirements through deployment. My work connects backend services, SQL data and the interface, in both modern .NET and established codebases.|В eWave Online я отвечала за функции в веб-проектах государственного, финансового и корпоративного сектора — от требований до развёртывания. Связывала серверные сервисы, данные SQL и интерфейс в современной .NET и старых кодовых базах.|ב־eWave Online הייתי אחראית על פיצ׳רים בפרויקטי אינטרנט למגזר הציבורי, הפיננסי והארגוני — מדרישות ועד העלאה לסביבת ייצור. העבודה שלי מחברת שירותי שרת, נתוני SQL וממשק, גם ב־.NET מודרני וגם בבסיסי קוד ותיקים.
+I’m Sofia, a full-stack developer in Tel Aviv. I care about what happens between a business requirement and the person using the result.|Я София, full-stack разработчик из Тель-Авива. Мне важно всё, что происходит между бизнес-требованием и человеком, который пользуется результатом.|אני סופיה, מפתחת Full-stack מתל אביב. אני אוהבת להבין איך מערכת עובדת ולעזור לאנשים להשתמש בה בקלות.
+At eWave Online, I owned features across public-sector, financial-services and enterprise web projects — from requirements through deployment. My work connects backend services, SQL data and the interface, in both modern .NET and established codebases.|В eWave Online я отвечала за функции в веб-проектах государственного, финансового и корпоративного сектора — от требований до развёртывания. Связывала серверные сервисы, данные SQL и интерфейс в современной .NET и старых кодовых базах.|ב־eWave Online פיתחתי פיצ׳רים למערכות ציבוריות, פיננסיות וארגוניות — משלב הדרישות ועד העלייה לאוויר. עבדתי על צד השרת, SQL והממשק, גם במערכות .NET חדשות וגם בקוד ותיק.
 Before software, I served in international cooperation, coordinating visits, preparing briefings and translating across languages. Clear communication has been a consistent part of my work.|До разработки я служила в сфере международного сотрудничества: координировала визиты, готовила брифинги и переводила. Понятная коммуникация всегда была частью моей работы.|לפני הפיתוח שירתתי בתחום שיתוף הפעולה הבינלאומי: תיאמתי ביקורים, הכנתי תדריכים ותרגמתי בין שפות. תקשורת ברורה תמיד הייתה חלק מהעבודה שלי.
 I’m looking for a product-driven team where pragmatic engineering and usable software matter. Outside code, I’m drawn to visual art, languages and discovering new places.|Ищу продуктовую команду, где ценят практичную разработку и удобное ПО. Вне кода меня привлекают визуальное искусство, языки и новые места.|אני מחפשת צוות מוצר שמעריך פיתוח מעשי ותוכנה נוחה לשימוש. מחוץ לקוד אני נמשכת לאמנות חזותית, לשפות ולגילוי מקומות חדשים.
-LET’S TALK IN|ЯЗЫКИ ОБЩЕНИЯ|אפשר לדבר איתי ב־
-English & Hebrew · Fluent|Английский и иврит · Свободно|אנגלית ועברית · שוטפת
+LET’S TALK IN|ЯЗЫКИ ОБЩЕНИЯ|שפות
+English & Hebrew · Fluent|Английский и иврит · Свободно|עברית ואנגלית · שוטפת
 Ukrainian & Russian · Native|Украинский и русский · Родные|אוקראינית ורוסית · שפות אם
 German · Conversational|Немецкий · Разговорный|גרמנית · רמת שיחה
 Full Stack Developer|Full-stack разработчик|מפתחת Full-stack
@@ -215,7 +213,7 @@ Manual workflows|Ручные процессы|תהליכי עבודה ידני�
 Turn a repeated manual task into an automated process or a clearer back-office interface.|Превратить повторяющуюся ручную задачу в автоматизированный процесс или более понятный интерфейс бэк-офиса.|הפיכת משימה ידנית חוזרת לתהליך אוטומטי או לממשק Back-office ברור יותר.
 For project enquiries, tell me what happens now, what should happen instead and which technologies are involved. We can agree on scope, timing and cost after reviewing the task.|Для обсуждения проекта расскажите, что происходит сейчас, как должно быть и какие технологии используются. После рассмотрения задачи согласуем объём, сроки и стоимость.|לפניות לגבי פרויקט, ספרו מה קורה עכשיו, מה אמור לקרות במקום ובאילו טכנולוגיות משתמשים. לאחר בדיקת המשימה נוכל להסכים על היקף, לוח זמנים ועלות.
 Project services|Проектные услуги|שירותי פרויקטים
-View repository|Посмотреть репозиторий|לצפייה במאגר הקוד
+View repository|Посмотреть репозиторий|לקוד ב־GitHub
 Engineering decisions|Технические решения|החלטות הנדסיות
 Tests & contracts|Тесты и контракты|בדיקות וחוזי API
 xUnit endpoint tests cover conflicting idempotency keys, replay behavior, validation, JWT permissions and rate limits.|Тесты эндпоинтов на xUnit проверяют конфликтующие ключи идемпотентности, повторные запросы, валидацию, права JWT и ограничения частоты запросов.|בדיקות נקודות קצה ב־xUnit בודקות מפתחות אידמפוטנטיות סותרים, בקשות חוזרות, אימות נתונים, הרשאות JWT והגבלת קצב בקשות.
@@ -286,7 +284,7 @@ Looking for a full-stack developer or help improving an existing system? You can
 Your next click could start a conversation.|Следующий клик может стать началом разговора.|הלחיצה הבאה יכולה להתחיל שיחה.
 View contact options|Посмотреть контакты|הצגת אפשרויות יצירת קשר
 Hi, I’m Sofia. Let me show you around.|Привет, я София. Давай покажу, над чем я работала.|היי, אני סופיה. בואו אראה לכם על מה עבדתי.
-Meet Sofia|Познакомимся|היכרות עם סופיה
+Meet Sofia|Познакомимся|קצת עליי
 Ask my drone for a tour|Попросить дрона провести экскурсию|בקשו מהרחפן סיור
 Ask the drone|Спросить дрона|שאלו את הרחפן
 DRONE / PORTFOLIO GUIDE|ДРОН / ПРОВОДНИК|רחפן / מדריך לתיק העבודות
@@ -459,7 +457,7 @@ My approach|Мой подход|הגישה שלי
 Explore|Разделы|ניווט
 Connect|Связь|קישורים
 Footer navigation|Навигация внизу сайта|ניווט בתחתית האתר
-Complex systems. Clearer workflows.|Сложные системы. Понятные процессы.|מערכות מורכבות. תהליכים ברורים יותר.
+Complex systems. Clearer workflows.|Сложные системы. Понятные процессы.|פיתוח ושיפור מערכות קיימות.
 The code outlived several generations of developers. In places, it took revenge.|Код пережил несколько поколений разработчиков. Местами отомстил.|הקוד שרד כמה דורות של מפתחים. פה ושם הוא נקם.
 Let’s go deeper. Almost nobody reads this far.|Идём глубже. Там уже почти никто не читает.|נכנסים עמוק יותר. כאן כבר כמעט אף אחד לא קורא.
 Select a layer to explore my work.|Выбери слой, чтобы узнать о моей работе.|בחרו שכבה כדי להכיר את העבודה שלי.
@@ -505,57 +503,57 @@ Connect the tools to the decisions behind my projects.|Посмотри, как 
 Worked on Azure AD identity, Pulseem email/SMS, and training and CRM APIs.|Работала с идентификацией Azure AD, email/SMS через Pulseem и API систем обучения и CRM.|עבדתי עם הזדהות Azure AD, דוא״ל/SMS דרך Pulseem ו-API של מערכות הדרכה ו-CRM.
 Open portfolio guide|Открыть гид по портфолио|פתיחת מדריך תיק העבודות
 Beyond the code|За пределами кода|מעבר לקוד
-Tel Aviv · Freelance projects & .NET roles|Тель-Авив · Фриланс-проекты и работа в .NET|תל אביב · פרויקטי פרילנס ותפקידי .NET
-Better systems.|Улучшаю системы.|מערכות טובות יותר.
-Less manual work.|Убираю ручную работу.|פחות עבודה ידנית.
-I’m Sofia, a full-stack .NET developer. I fix, extend and simplify the systems your business already uses.|Я София, full-stack .NET-разработчик. Исправляю, развиваю и упрощаю системы, которыми уже пользуется ваш бизнес.|אני סופיה, מפתחת Full-stack .NET. מתקנת, מרחיבה ומפשטת מערכות שהעסק שלכם כבר משתמש בהן.
-Discuss a project|Обсудить проект|דיון על פרויקט
-See my work|Посмотреть работы|לצפייה בעבודות
+Tel Aviv · Freelance projects & .NET roles|Тель-Авив · Фриланс-проекты и работа в .NET|תל אביב · פרילנס ותפקידי .NET
+Better systems.|Улучшаю системы.|משפרת מערכות.
+Less manual work.|Убираю ручную работу.|מצמצמת עבודה ידנית.
+I’m Sofia, a full-stack .NET developer. I fix, extend and simplify the systems your business already uses.|Я София, full-stack .NET-разработчик. Исправляю, развиваю и упрощаю системы, которыми уже пользуется ваш бизнес.|מפתחת Full-stack ב־.NET. מתקנת תקלות, מוסיפה יכולות והופכת תהליכים ידניים לאוטומטיים.
+Discuss a project|Обсудить проект|נדבר על הפרויקט
+See my work|Посмотреть работы|לפרויקטים שלי
 Services|Услуги|שירותים
 Let’s talk|Связаться|נדבר
 Commercial work at eWave Online. Client identity and proprietary screens are withheld.|Коммерческая работа в eWave Online. Имя клиента и внутренние экраны не раскрываются.|עבודה מסחרית ב-eWave Online. זהות הלקוח והמסכים הפנימיים אינם מוצגים.
 Start with the result. Explore the implementation when you want more detail.|Начните с результата. Откройте реализацию, если хотите узнать подробности.|התחילו מהתוצאה. פתחו את פרטי המימוש כשתרצו להעמיק.
-FREELANCE / HOW I CAN HELP|ФРИЛАНС / ЧЕМ Я МОГУ ПОМОЧЬ|פרילנס / איך אוכל לעזור
-What needs|Что нужно|מה צריך
-to work better?|улучшить?|לעבוד טוב יותר?
-Focused improvements to existing systems, from the database to the screen.|Конкретные улучшения существующих систем — от базы данных до интерфейса.|שיפורים ממוקדים במערכות קיימות, מבסיס הנתונים ועד לממשק.
-A bug to fix. A feature to add.|Нужно исправить ошибку или добавить функцию.|באג שצריך לתקן. יכולת שצריך להוסיף.
-Bug fixes, API changes, forms and improvements to existing .NET or Umbraco websites.|Исправление ошибок, изменения API, формы и доработка сайтов на .NET или Umbraco.|תיקוני באגים, שינויי API, טפסים ושיפורים באתרי .NET או Umbraco קיימים.
+FREELANCE / HOW I CAN HELP|ФРИЛАНС / ЧЕМ Я МОГУ ПОМОЧЬ|איך אוכל לעזור
+What needs|Что нужно|מה אפשר
+to work better?|улучшить?|לשפר?
+Focused improvements to existing systems, from the database to the screen.|Конкретные улучшения существующих систем — от базы данных до интерфейса.|תיקונים ושיפורים במערכות קיימות — במסד הנתונים, בצד השרת ובממשק.
+A bug to fix. A feature to add.|Нужно исправить ошибку или добавить функцию.|תיקון תקלות והוספת יכולות
+Bug fixes, API changes, forms and improvements to existing .NET or Umbraco websites.|Исправление ошибок, изменения API, формы и доработка сайтов на .NET или Umbraco.|תיקון תקלות, עדכון API ופיתוח טפסים באתרי .NET ו־Umbraco קיימים.
 What you get|Что вы получите|מה תקבלו
 A focused code change and verification of the affected workflow.|Изменение нужного кода и проверка затронутого сценария.|שינוי ממוקד בקוד ובדיקת התהליך שהושפע.
 Discuss this task|Обсудить задачу|נדבר על המשימה
-Slow queries. Old procedures.|Медленные запросы и старые процедуры.|שאילתות איטיות. פרוצדורות ישנות.
-Investigate slow queries, stored procedures and data-access logic in an existing application.|Разбор медленных запросов, хранимых процедур и доступа к данным в существующем приложении.|בדיקת שאילתות איטיות, פרוצדורות ולוגיקת גישה לנתונים באפליקציה קיימת.
+Slow queries. Old procedures.|Медленные запросы и старые процедуры.|שיפור שאילתות ופרוצדורות
+Investigate slow queries, stored procedures and data-access logic in an existing application.|Разбор медленных запросов, хранимых процедур и доступа к данным в существующем приложении.|איתור הסיבה לשאילתות איטיות ושיפור הגישה לנתונים במערכת הקיימת.
 A clear explanation of the issue, proposed changes and a comparison using the available environment.|Понятное объяснение причины, предлагаемые изменения и сравнение в доступной среде.|הסבר ברור של הבעיה, שינויים מוצעים והשוואה בסביבה הזמינה.
-Less copying. Fewer manual steps.|Меньше копирования и ручных действий.|פחות העתקות. פחות צעדים ידניים.
-Connect external APIs or improve repeated work in an internal dashboard or business workflow.|Подключение внешних API и автоматизация повторяющихся действий в рабочих процессах и внутренних системах.|חיבור API חיצוניים או שיפור עבודה חוזרת בדשבורד פנימי או בתהליך עסקי.
+Less copying. Fewer manual steps.|Меньше копирования и ручных действий.|חיבור מערכות ואוטומציה
+Connect external APIs or improve repeated work in an internal dashboard or business workflow.|Подключение внешних API и автоматизация повторяющихся действий в рабочих процессах и внутренних системах.|חיבור לשירותים חיצוניים והחלפת פעולות ידניות בתהליכים אוטומטיים.
 An agreed integration or workflow, with validation and error handling.|Согласованная интеграция или рабочий процесс с проверками и обработкой ошибок.|אינטגרציה או תהליך מוסכמים, עם ולידציה וטיפול בשגיאות.
-Describe the task|Опишите задачу|תארו את המשימה
-What happens now, and what should happen instead?|Что происходит сейчас и что должно происходить?|מה קורה היום, ומה צריך לקרות במקום?
-Agree on the scope|Согласуем объём|נסכם את ההיקף
-We agree on the deliverables, timing and cost before implementation.|До начала разработки согласуем результат, сроки и стоимость.|נסכם את התוצרים, לוחות הזמנים והעלות לפני המימוש.
-Build & verify|Реализую и проверю|מימוש ובדיקה
-I implement the agreed changes and explain how to review the result.|Внесу согласованные изменения и объясню, как проверить результат.|אממש את השינויים המוסכמים ואסביר איך לבדוק את התוצאה.
+Describe the task|Опишите задачу|ספרו לי על המשימה
+What happens now, and what should happen instead?|Что происходит сейчас и что должно происходить?|מה קורה היום, ומה תרצו לשנות?
+Agree on the scope|Согласуем объём|נסכם את הפרטים
+We agree on the deliverables, timing and cost before implementation.|До начала разработки согласуем результат, сроки и стоимость.|לפני תחילת העבודה נסכם מה יבוצע, מתי ובאיזו עלות.
+Build & verify|Реализую и проверю|פיתוח ובדיקה
+I implement the agreed changes and explain how to review the result.|Внесу согласованные изменения и объясню, как проверить результат.|אבצע את השינויים, אבדוק אותם ואסביר איך לבדוק את התוצאה.
 Explore the full toolkit|Все технологии и инструменты|כל הטכנולוגיות והכלים
-LET’S WORK TOGETHER|ДАВАЙТЕ РАБОТАТЬ ВМЕСТЕ|בואו נעבוד יחד
-Tell me what|Расскажите, что|ספרו לי מה
-you need.|вам нужно.|אתם צריכים.
-A short description is enough to start. No technical specification needed.|Для начала достаточно короткого описания. Готовое техническое задание не требуется.|תיאור קצר מספיק כדי להתחיל. אין צורך באפיון טכני מוכן.
-Have an existing system that could work better? Let’s define a useful next step.|Есть система, которую хочется улучшить? Давайте определим полезный следующий шаг.|יש מערכת קיימת שאפשר לשפר? נגדיר יחד את הצעד הבא.
+LET’S WORK TOGETHER|ДАВАЙТЕ РАБОТАТЬ ВМЕСТЕ|יצירת קשר
+Tell me what|Расскажите, что|מה תרצו
+you need.|вам нужно.|לשפר?
+A short description is enough to start. No technical specification needed.|Для начала достаточно короткого описания. Готовое техническое задание не требуется.|אפשר להתחיל מתיאור קצר של המשימה. אין צורך באפיון מוכן.
+Have an existing system that could work better? Let’s define a useful next step.|Есть система, которую хочется улучшить? Давайте определим полезный следующий шаг.|ספרו לי מה לא עובד כמו שצריך, או איזו יכולת תרצו להוסיף.
 Hiring for a .NET role?|Ищете .NET-разработчика в команду?|מגייסים לתפקיד .NET?
-I’m also open to full-stack .NET opportunities. My CV and LinkedIn have more about my experience.|Я также открыта к предложениям full-stack .NET. Подробнее об опыте — в резюме и LinkedIn.|אני פתוחה גם להזדמנויות Full-stack .NET. מידע נוסף על הניסיון שלי בקורות החיים וב-LinkedIn.
+I’m also open to full-stack .NET opportunities. My CV and LinkedIn have more about my experience.|Я также открыта к предложениям full-stack .NET. Подробнее об опыте — в резюме и LinkedIn.|אני מחפשת גם תפקידי Full-stack ב־.NET. פרטים נוספים בקורות החיים וב־LinkedIn.
 How much will it cost?|Сколько это будет стоить?|כמה זה יעלה?
-The price depends on the task, the existing code and the access needed. We agree on scope and cost after reviewing the requirements.|Стоимость зависит от задачи, существующего кода и необходимого доступа. Объём и цену согласуем после разбора требований.|העלות תלויה במשימה, בקוד הקיים ובגישה הנדרשת. נסכם את ההיקף והעלות לאחר בדיקת הדרישות.
+The price depends on the task, the existing code and the access needed. We agree on scope and cost after reviewing the requirements.|Стоимость зависит от задачи, существующего кода и необходимого доступа. Объём и цену согласуем после разбора требований.|המחיר תלוי במשימה ובמצב הקוד הקיים. אחרי שאכיר את הדרישות, נסכם את היקף העבודה והעלות.
 What can I help with?|С чем нужна помощь?|במה אוכל לעזור?
-Not sure yet|Пока не знаю|עדיין לא בטוח
+Not sure yet|Пока не знаю|עוד לא החלטתי
 .NET / Umbraco fixes|.NET / Umbraco: исправления|תיקוני .NET / Umbraco
 APIs & workflow automation|API и автоматизация процессов|API ואוטומציה של תהליכים
 What would you like to change?|Что вы хотите изменить?|מה תרצו לשנות?
-What happens now? What should happen instead? Add the technologies or a public link if useful.|Что происходит сейчас? Что должно происходить? При необходимости укажите технологии или публичную ссылку.|מה קורה היום? מה צריך לקרות במקום? אפשר לציין טכנולוגיות או קישור ציבורי רלוונטי.
+What happens now? What should happen instead? Add the technologies or a public link if useful.|Что происходит сейчас? Что должно происходить? При необходимости укажите технологии или публичную ссылку.|מה קורה היום ומה תרצו שיקרה? אפשר לצרף פרטים על הטכנולוגיות או קישור ציבורי.
 Timing or constraints (optional)|Сроки или ограничения (необязательно)|לוחות זמנים או מגבלות (לא חובה)
-A deadline, a budget range or a useful constraint|Срок, диапазон бюджета или важное ограничение|מועד יעד, טווח תקציב או מגבלה חשובה
+A deadline, a budget range or a useful constraint|Срок, диапазон бюджета или важное ограничение|למשל: מועד סיום רצוי, תקציב או מגבלה שחשוב להכיר
 Please don’t include passwords, access tokens or private customer data.|Не указывайте пароли, токены доступа и личные данные клиентов.|נא לא לכלול סיסמאות, אסימוני גישה או מידע פרטי של לקוחות.
-Prepare email|Подготовить письмо|הכנת הודעת דוא״ל
+Prepare email|Подготовить письмо|הכנת טיוטת מייל
 Copy brief|Скопировать заявку|העתקת הפנייה
 Opens a draft in your email app. Nothing is sent automatically. You can also copy the brief and email it directly.|Откроется черновик в вашей почтовой программе. Ничего не отправляется автоматически. Можно также скопировать заявку и отправить её самостоятельно.|ייפתח טיוטה באפליקציית הדוא״ל שלכם. דבר לא נשלח אוטומטית. אפשר גם להעתיק את הפנייה ולשלוח אותה ישירות.
 Email me directly using the address beside this form.|Напишите мне напрямую по адресу рядом с формой.|אפשר לשלוח לי דוא״ל ישירות לכתובת שליד הטופס.
@@ -576,10 +574,10 @@ Sofia works on .NET and Umbraco fixes, SQL improvements, API integrations and wo
 Describe your project|Расскажите о проекте|ספרו על הפרויקט שלכם
 Freelance services|Фриланс-услуги|שירותי פרילנס
 Share a task, or get in touch about a .NET role. The project brief prepares an email draft for you to review and send.|Опишите задачу или напишите о вакансии .NET. Форма подготовит черновик письма, который можно проверить и отправить.|שתפו משימה או צרו קשר לגבי תפקיד .NET. טופס הפנייה מכין טיוטת דוא״ל שתוכלו לבדוק ולשלוח.
-Review the draft here, then open it in your email app or copy it. Nothing is sent automatically.|Проверьте черновик здесь, затем откройте его в почте или скопируйте. Ничего не отправляется автоматически.|בדקו כאן את הטיוטה, ואז פתחו אותה באפליקציית הדוא״ל או העתיקו אותה. דבר לא נשלח אוטומטית.
+Review the draft here, then open it in your email app or copy it. Nothing is sent automatically.|Проверьте черновик здесь, затем откройте его в почте или скопируйте. Ничего не отправляется автоматически.|אפשר לבדוק את הטיוטה כאן ולפתוח אותה במייל או להעתיק אותה. דבר לא נשלח אוטומטית.
 Please describe the task.|Опишите задачу.|נא לתאר את המשימה.
-PERSONAL PROJECTS / RUN LOCALLY|ЛИЧНЫЕ ПРОЕКТЫ / ЛОКАЛЬНЫЙ ЗАПУСК|פרויקטים אישיים / הרצה מקומית
-Habits become quests. Progress becomes visible.|Привычки становятся задачами, а прогресс — заметным.|הרגלים הופכים למשימות. ההתקדמות נעשית ברורה.
+PERSONAL PROJECTS / RUN LOCALLY|ЛИЧНЫЕ ПРОЕКТЫ / ЛОКАЛЬНЫЙ ЗАПУСК|פרויקטים אישיים · הדגמות מקומיות
+Habits become quests. Progress becomes visible.|Привычки становятся задачами, а прогресс — заметным.|משימות יומיומיות, התקדמות של דמות
 Create a character, choose starter quests and track progress in a habit-building app.|Создание персонажа, выбор стартовых задач и отслеживание прогресса в приложении для привычек.|יצירת דמות, בחירת משימות התחלתיות ומעקב התקדמות באפליקציה לבניית הרגלים.
 Checked locally: onboarding and quest completion, including the progress update.|Проверено локально: настройка персонажа, завершение задачи и обновление прогресса.|נבדק מקומית: תהליך ההתחלה, השלמת משימה ועדכון ההתקדמות.
 See the working screen|Посмотреть рабочий экран|לצפייה במסך הפעיל
@@ -588,12 +586,12 @@ A catalog with practical editing workflows.|Каталог с понятными
 Browse a movie collection, narrow it by genre and use forms to manage its records.|Просмотр коллекции фильмов, фильтрация по жанру и формы для управления записями.|עיון באוסף סרטים, סינון לפי ז׳אנר וטפסים לניהול הרשומות.
 Checked locally: catalog, genre filtering and required-field validation.|Проверено локально: каталог, фильтрация по жанру и проверка обязательных полей.|נבדק מקומית: קטלוג, סינון לפי ז׳אנר ובדיקת שדות חובה.
 Personal project running with a local SQLite database and sample movie records.|Личный проект с локальной базой SQLite и демонстрационными записями фильмов.|פרויקט אישי שפועל עם בסיס נתונים מקומי ב-SQLite ורשומות סרטים לדוגמה.
-Remote collaboration · One-off tasks welcome|Удалённая работа · Разовые задачи приветствуются|עבודה מרחוק · אפשר לפנות גם למשימות חד-פעמיות
+Remote collaboration · One-off tasks welcome|Удалённая работа · Разовые задачи приветствуются|עבודה מרחוק · גם משימות חד־פעמיות
 Can I start with a small task?|Можно начать с небольшой задачи?|אפשר להתחיל ממשימה קטנה?
-Yes. I take one-off requests and work remotely. We agree on a specific task and its scope before starting.|Да. Я беру разовые задачи и работаю удалённо. До начала согласуем конкретную задачу и объём работы.|כן. אני מקבלת פניות חד-פעמיות ועובדת מרחוק. נסכם את המשימה והיקף העבודה לפני שמתחילים.
+Yes. I take one-off requests and work remotely. We agree on a specific task and its scope before starting.|Да. Я беру разовые задачи и работаю удалённо. До начала согласуем конкретную задачу и объём работы.|כן, אני עובדת מרחוק ולוקחת גם משימות חד־פעמיות. לפני שמתחילים, נסכם בדיוק מה כלול בעבודה.
 What about ongoing support?|А дальнейшая поддержка?|ומה לגבי תמיכה שוטפת?
-Ongoing support and further changes require a separate agreement. They are not included automatically in a one-off task.|Постоянная поддержка и новые доработки требуют отдельного согласования. Они не включаются автоматически в разовую задачу.|תמיכה שוטפת ושינויים נוספים מחייבים הסכמה נפרדת. הם אינם נכללים אוטומטית במשימה חד-פעמית.
-Understand the system before changing it.|Понять систему до изменения кода.|להבין את המערכת לפני שמשנים אותה.
+Ongoing support and further changes require a separate agreement. They are not included automatically in a one-off task.|Постоянная поддержка и новые доработки требуют отдельного согласования. Они не включаются автоматически в разовую задачу.|אפשר לדון בתמיכה ובשינויים נוספים בנפרד. הם אינם כלולים אוטומטית במשימה חד־פעמית.
+Understand the system before changing it.|Понять систему до изменения кода.|להבין את הקוד לפני שמשנים אותו
 Cartograph maps C#, SQL and Umbraco dependencies so developers can explore call sites and assess the impact of a change.|Cartograph строит карту связей C#, SQL и Umbraco: помогает найти места вызова и оценить, что затронет изменение.|Cartograph ממפה קשרים בין C#, SQL ו-Umbraco כדי לאתר קריאות ולהעריך אילו רכיבים יושפעו משינוי.
 Checked locally: 102 nodes, 119 relationships and a stored-procedure trace in the LegacyShop sample.|Проверено локально: 102 узла, 119 связей и трассировка SQL-процедуры в примере LegacyShop.|נבדק מקומית: 102 צמתים, 119 קשרים ומעקב אחר פרוצדורת SQL בדוגמת LegacyShop.
 Explore the SQL trace|Посмотреть трассировку SQL|לצפייה במעקב SQL
@@ -627,7 +625,7 @@ Your consent choice is kept for six months. Switching to necessary only removes 
 Save my choice|Сохранить мой выбор|שמירת הבחירה שלי
 Your browser could not save this choice. Optional storage remains off.|Браузер не смог сохранить выбор. Необязательное сохранение остаётся выключенным.|הדפדפן לא הצליח לשמור את הבחירה. האחסון האופציונלי נשאר כבוי.
 Settings applied for this visit. Allow preference storage in cookie settings to remember them.|Настройки применены для текущего посещения. Чтобы запомнить их, разрешите сохранение в настройках cookie.|ההגדרות הוחלו לביקור הנוכחי. כדי לזכור אותן, אפשרו שמירת העדפות בהגדרות Cookie.
-Project feedback|Отзыв о совместной работе|משוב מהפרויקט
+Project feedback|Отзыв о совместной работе|משוב על העבודה שלי
 Sofia investigated all the issues in depth and provided a clear, understandable explanation for each one, including explanations that could be passed on to the client. […] Professional, well-organized work that shows a great deal of effort.|София подробно исследовала все ошибки и подготовила понятное объяснение по каждой из них, включая пояснения, которые можно передать клиенту. […] Профессиональная и организованная работа, в которой видно большое вложение сил.|סופיה חקרה לעומק את כל התקלות והביאה פירוט ברור ומובן עבור כל אחת מהן, כולל הסברים שניתן להעביר ללקוחה. […] עבודה מקצועית ומסודרת שמראה השקעה רבה.
 Project manager · Project for the Standards Institution of Israel|Руководитель проекта · проект для Института стандартов Израиля|ניהול פרויקט עבור מכון התקנים הישראלי
 Email excerpt · 24 December 2025 · Published with permission|Фрагмент письма · 24 декабря 2025 · Опубликовано с разрешения|קטע מהודעת דוא״ל · 24 בדצמבר 2025 · פורסם באישור
@@ -635,23 +633,23 @@ Translated from Hebrew|Перевод с иврита|המקור בעברית
 Read the Hebrew excerpt|Прочитать фрагмент на иврите|לקריאת הקטע בעברית
 Your message is voluntary and is used to respond to your enquiry. Read the privacy draft before sending.|Вы добровольно предоставляете сведения для ответа на обращение. Перед отправкой ознакомьтесь с черновиком политики конфиденциальности.|מסירת המידע היא מרצונכם ולצורך מענה לפנייה. קראו את טיוטת מדיניות הפרטיות לפני השליחה.
 Privacy policy|Политика конфиденциальности|מדיניות פרטיות
-Read the case study|Подробнее о проекте|לקריאת תיאור הפרויקט
-Commercial delivery and personal projects, with the decisions behind the work.|Коммерческий опыт и личные проекты — с объяснением принятых решений.|ניסיון מסחרי ופרויקטים אישיים, עם הסבר להחלטות שמאחוריהם.
-Legacy SQL, manual changes and a dashboard that needed a clearer workflow.|Старый SQL, ручные изменения и дашборд, которому требовался более понятный рабочий процесс.|SQL ותיק, שינויים ידניים ולוח בקרה שנדרש בו תהליך עבודה ברור יותר.
-I independently improved SQL, server-side logic, automation and the interface.|Я самостоятельно доработала SQL, серверную логику, автоматизацию и интерфейс.|שיפרתי באופן עצמאי את ה-SQL, הלוגיקה בצד השרת, האוטומציה והממשק.
+Read the case study|Подробнее о проекте|עוד על הפרויקט
+Commercial delivery and personal projects, with the decisions behind the work.|Коммерческий опыт и личные проекты — с объяснением принятых решений.|עבודה מסחרית לצד פרויקטים אישיים — מה עשיתי ואיך זה עובד.
+Legacy SQL, manual changes and a dashboard that needed a clearer workflow.|Старый SQL, ручные изменения и дашборд, которому требовался более понятный рабочий процесс.|מערכת ניהול עם פרוצדורות SQL ישנות ופעולות ידניות שהיה צריך לפשט.
+I independently improved SQL, server-side logic, automation and the interface.|Я самостоятельно доработала SQL, серверную логику, автоматизацию и интерфейс.|הייתי אחראית לשיפור ה־SQL, לוגיקת השרת והממשק, ולהוספת אוטומציה.
 The client expressed interest in buying the dashboard.|Клиент выразил желание приобрести дашборд.|הלקוח הביע עניין ברכישת לוח הבקרה.
-Explanatory diagram — no proprietary client screens.|Поясняющая схема — без внутренних экранов клиента.|תרשים להמחשה — ללא מסכים פנימיים של הלקוח.
-Cartograph traces a SQL procedure and shows the affected call site in the LegacyShop sample.|Cartograph показывает SQL-процедуру и место её вызова в демонстрационном LegacyShop.|Cartograph מציג פרוצדורת SQL ואת מקום הקריאה שלה בדוגמת LegacyShop.
-A completed quest and updated progress in the Life RPG local demo.|Завершённая задача и обновлённый прогресс в локальной демонстрации Life RPG.|משימה שהושלמה והתקדמות מעודכנת בהדגמה המקומית של Life RPG.
-A developer tool for exploring C#, SQL and Umbraco dependencies before making a change.|Инструмент для изучения связей C#, SQL и Umbraco перед изменением системы.|כלי למפתחים לבחינת קשרים בין C#, SQL ו-Umbraco לפני שינוי במערכת.
-A habit-building app with character creation, quests and visible progress.|Приложение для привычек с созданием персонажа, задачами и наглядным прогрессом.|אפליקציה לבניית הרגלים עם יצירת דמות, משימות והתקדמות ברורה.
-More backend work: business rules, safe retries and traceable policy changes.|Ещё один backend-проект: бизнес-правила, безопасные повторные запросы и история изменений полисов.|פרויקט backend נוסף: כללים עסקיים, בקשות חוזרות בטוחות והיסטוריית שינויים בפוליסות.
+Explanatory diagram — no proprietary client screens.|Поясняющая схема — без внутренних экранов клиента.|תרשים להמחשה בלבד. המסכים המקוריים של הלקוח אינם מוצגים.
+Cartograph traces a SQL procedure and shows the affected call site in the LegacyShop sample.|Cartograph показывает SQL-процедуру и место её вызова в демонстрационном LegacyShop.|Cartograph מציג היכן קוראים לפרוצדורת SQL בקוד של פרויקט הדוגמה LegacyShop.
+A completed quest and updated progress in the Life RPG local demo.|Завершённая задача и обновлённый прогресс в локальной демонстрации Life RPG.|השלמת משימה ועדכון ההתקדמות בהדגמה המקומית של Life RPG.
+A developer tool for exploring C#, SQL and Umbraco dependencies before making a change.|Инструмент для изучения связей C#, SQL и Umbraco перед изменением системы.|כלי שמציג קשרים בין C#, SQL ו־Umbraco כדי להבין על מה שינוי בקוד עשוי להשפיע.
+A habit-building app with character creation, quests and visible progress.|Приложение для привычек с созданием персонажа, задачами и наглядным прогрессом.|אפליקציה לבניית הרגלים: יוצרים דמות, משלימים משימות ועוקבים אחר ההתקדמות.
+More backend work: business rules, safe retries and traceable policy changes.|Ещё один backend-проект: бизнес-правила, безопасные повторные запросы и история изменений полисов.|פרויקט צד שרת: כללים עסקיים, טיפול בבקשות חוזרות ותיעוד שינויים בפוליסות.
 Accessibility statement|Декларация доступности|הצהרת נגישות
 The task|Задача|המשימה
 My role|Моя роль|התפקיד שלי
 The solution|Решение|הפתרון
-See it in action|Посмотреть в действии|לראות בפעולה
-Evidence & limitations|Подтверждения и ограничения|מה נבדק ומהן המגבלות
+See it in action|Посмотреть в действии|הדגמה
+Evidence & limitations|Подтверждения и ограничения|מה נבדק ומה עדיין לא
 Modernizing a client back office|Модернизация клиентского back office|שדרוג מערכת ניהול ללקוח
 The work connected stored procedures, application logic, background tasks and the interface. Explore each change below.|Работа связала хранимые процедуры, логику приложения, фоновые задачи и интерфейс. Ниже можно изучить каждое изменение.|העבודה חיברה פרוצדורות SQL, לוגיקת יישום, משימות רקע וממשק. אפשר לבחון כל שינוי בהמשך.
 This case uses an explanatory diagram, not proprietary screens. The source code is no longer available to me, and I do not claim measured performance gains or a completed purchase.|В кейсе используется поясняющая схема, а не внутренние экраны. Исходный код мне больше недоступен; я не заявляю измеренного ускорения или состоявшейся покупки.|התיאור משתמש בתרשים להמחשה ולא במסכים פנימיים. קוד המקור כבר אינו זמין לי, ואיני טוענת לשיפור ביצועים מדוד או לרכישה שהושלמה.
@@ -660,14 +658,14 @@ Business rules and predictable writes in a personal .NET API.|Бизнес-пр�
 Manage customers and policy lifecycles while handling duplicate requests and conflicting updates.|Управлять клиентами и жизненным циклом полисов, обрабатывая повторные запросы и конфликтующие изменения.|לנהל לקוחות ומחזור חיי פוליסות תוך טיפול בבקשות כפולות ובעדכונים מתנגשים.
 I implemented the backend, business rules and API tests in this personal project.|В этом личном проекте я реализовала backend, бизнес-правила и тесты API.|בפרויקט האישי הזה מימשתי את ה-backend, הכללים העסקיים ובדיקות ה-API.
 The interactive example is a browser simulation. It does not call a hosted API, and the full SQL Server deployment was not verified in this portfolio preview.|Интерактивный пример — симуляция в браузере. Он не обращается к опубликованному API; полный запуск с SQL Server в этой демонстрации портфолио не проверен.|הדוגמה האינטראקטיבית היא סימולציה בדפדפן. היא אינה פונה ל-API מתארח, ופריסה מלאה עם SQL Server לא נבדקה בתצוגה הזו.
-Before changing a legacy system, understand which C# methods, SQL procedures and CMS elements depend on one another.|Перед изменением старой системы понять, какие методы C#, SQL-процедуры и элементы CMS зависят друг от друга.|לפני שינוי במערכת ותיקה, להבין אילו מתודות C#, פרוצדורות SQL ורכיבי CMS תלויים זה בזה.
-A personal developer-tool project connecting indexing, a searchable graph and a web interface.|Личный инструмент для разработчиков, объединяющий индексацию, поиск по графу и веб-интерфейс.|פרויקט כלי פיתוח אישי המחבר אינדוקס, גרף עם חיפוש וממשק אינטרנט.
-Roslyn, T-SQL parsing and Umbraco/uSync indexing feed a SQLite graph. The dashboard and MCP tools expose search, call sites and impact information.|Roslyn, разбор T-SQL и индексация Umbraco/uSync наполняют граф в SQLite. Дашборд и MCP-инструменты показывают поиск, места вызова и затрагиваемые компоненты.|Roslyn, ניתוח T-SQL ואינדוקס Umbraco/uSync מזינים גרף ב-SQLite. לוח הבקרה וכלי MCP מציגים חיפוש, מקומות קריאה והשפעות אפשריות.
-LegacyShop overview: projects, endpoints, procedures and integrations found by the indexer.|Обзор LegacyShop: проекты, endpoints, процедуры и интеграции, найденные индексатором.|סקירת LegacyShop: פרויקטים, endpoints, פרוצדורות ואינטגרציות שנמצאו באינדוקס.
+Before changing a legacy system, understand which C# methods, SQL procedures and CMS elements depend on one another.|Перед изменением старой системы понять, какие методы C#, SQL-процедуры и элементы CMS зависят друг от друга.|לפני שמשנים מערכת ותיקה, צריך לדעת אילו רכיבי C#, פרוצדורות SQL ורכיבי CMS תלויים זה בזה.
+A personal developer-tool project connecting indexing, a searchable graph and a web interface.|Личный инструмент для разработчиков, объединяющий индексацию, поиск по графу и веб-интерфейс.|פיתחתי כלי אישי שמאנדקס קוד ומציג את הקשרים בגרף עם חיפוש.
+Roslyn, T-SQL parsing and Umbraco/uSync indexing feed a SQLite graph. The dashboard and MCP tools expose search, call sites and impact information.|Roslyn, разбор T-SQL и индексация Umbraco/uSync наполняют граф в SQLite. Дашборд и MCP-инструменты показывают поиск, места вызова и затрагиваемые компоненты.|הכלי משתמש ב־Roslyn, בניתוח T-SQL ובאינדוקס של Umbraco/uSync, ושומר את הקשרים ב־SQLite. בממשק ובכלי ה־MCP אפשר לחפש רכיבים, למצוא קריאות בקוד ולבדוק השפעות אפשריות של שינוי.
+LegacyShop overview: projects, endpoints, procedures and integrations found by the indexer.|Обзор LegacyShop: проекты, endpoints, процедуры и интеграции, найденные индексатором.|סקירת LegacyShop: פרויקטים, נקודות קצה, פרוצדורות ואינטגרציות שהכלי זיהה.
 The local LegacyShop sample produced 102 nodes and 119 relationships. These are demonstration counts, not business-impact metrics. The preview ran without an AI service; external MCP integration and cloud chat were not tested.|Локальный пример LegacyShop дал 102 узла и 119 связей. Это объём демонстрации, а не бизнес-показатели. Запуск работал без AI-сервиса; подключение к внешнему MCP-клиенту и облачный чат не проверялись.|דוגמת LegacyShop המקומית יצרה 102 צמתים ו-119 קשרים. אלה נתוני הדגמה ולא מדדי השפעה עסקית. ההרצה פעלה ללא שירות AI; חיבור ללקוח MCP חיצוני וצ׳אט בענן לא נבדקו.
-Turn everyday habits into quests with a character, rewards and visible progress.|Превратить повседневные привычки в задачи с персонажем, наградами и наглядным прогрессом.|להפוך הרגלים יומיומיים למשימות עם דמות, תגמולים והתקדמות ברורה.
-A personal application project with a React Native / Expo interface and a .NET backend. This case demonstrates the local interface flow.|Личный проект приложения с интерфейсом React Native / Expo и backend на .NET. В этом кейсе показан локальный сценарий интерфейса.|פרויקט יישום אישי עם ממשק React Native / Expo ו-backend ב-.NET. התיאור מציג את תהליך הממשק המקומי.
-Create a character, choose starter quests, claim a daily reward and complete a quest to update progress.|Создать персонажа, выбрать стартовые задачи, получить ежедневную награду и завершить задачу с обновлением прогресса.|ליצור דמות, לבחור משימות התחלה, לקבל תגמול יומי ולהשלים משימה שמעדכנת את ההתקדמות.
+Turn everyday habits into quests with a character, rewards and visible progress.|Превратить повседневные привычки в задачи с персонажем, наградами и наглядным прогрессом.|לעזור להתמיד בהרגלים באמצעות משימות, דמות ותגמולים.
+A personal application project with a React Native / Expo interface and a .NET backend. This case demonstrates the local interface flow.|Личный проект приложения с интерфейсом React Native / Expo и backend на .NET. В этом кейсе показан локальный сценарий интерфейса.|פרויקט אישי עם ממשק ב־React Native/Expo וצד שרת ב־.NET. כאן מוצגת ההדגמה המקומית של הממשק.
+Create a character, choose starter quests, claim a daily reward and complete a quest to update progress.|Создать персонажа, выбрать стартовые задачи, получить ежедневную награду и завершить задачу с обновлением прогресса.|יוצרים דמות, בוחרים משימות, מקבלים תגמול יומי ומשלימים משימות כדי להתקדם.
 The character dashboard in the Life RPG local demo.|Экран персонажа в локальной демонстрации Life RPG.|מסך הדמות בהדגמה המקומית של Life RPG.
 Onboarding, the daily reward and quest completion were checked in the built-in local demo. Cloud sync, server authentication and AI services were not verified by these screens.|Настройка персонажа, ежедневная награда и завершение задачи проверены во встроенном локальном деморежиме. Эти экраны не подтверждают облачную синхронизацию, серверную авторизацию или AI-сервисы.|יצירת הדמות, התגמול היומי והשלמת המשימה נבדקו במצב ההדגמה המקומי המובנה. המסכים אינם מאמתים סנכרון בענן, אימות בשרת או שירותי AI.
 Modernizing a client back office · Sofia Museichuk|Модернизация клиентского back office · Sofia Museichuk|שדרוג מערכת ניהול ללקוח · Sofia Museichuk
@@ -720,7 +718,6 @@ View at full size|Открыть в полном размере|צפייה בג�
 Fit image|Уместить изображение|התאמת התמונה לחלון
 Loading screenshot…|Загрузка скриншота…|טעינת צילום המסך…
 The screenshot could not be loaded. Close this view and open the image link directly.|Не удалось загрузить скриншот. Закройте это окно и откройте ссылку на изображение напрямую.|לא ניתן לטעון את צילום המסך. סגרו חלון זה ופתחו את הקישור לתמונה ישירות.
-
 Commercial work and personal projects.|Коммерческая работа и личные проекты.|עבודה מסחרית ופרויקטים אישיים.
 Start with the client dashboard, Cartograph or Life RPG. Each case explains my contribution and its limitations.|Начните с клиентского дашборда, Cartograph или Life RPG. В каждом кейсе описаны мой вклад и ограничения.|התחילו בלוח הבקרה, ב־Cartograph או ב־Life RPG. כל מקרה מתאר את התרומה שלי ואת מגבלותיו.
 Understand a system before changing it.|Понять систему до изменений.|להבין את המערכת לפני שמשנים אותה.
@@ -728,3 +725,98 @@ Explore dependencies between C#, SQL and Umbraco in a local sample.|Изучит
 Habits become quests.|Привычки становятся квестами.|הרגלים הופכים למשימות.
 See character creation, quests and progress in the local demo.|Посмотрите создание персонажа, задачи и прогресс в локальной демонстрации.|צפו ביצירת דמות, משימות והתקדמות בהדגמה המקומית.
 Breadcrumb|Навигационная цепочка|נתיב ניווט
+Full-stack .NET developer|Full-stack .NET-разработчик|מפתחת Full-stack ב־.NET
+I fix and extend existing .NET and Umbraco websites, APIs and SQL workflows.|Исправляю и развиваю сайты на .NET и Umbraco, API и процессы работы с SQL.|מתקנת תקלות ומפתחת יכולות באתרי .NET ו־Umbraco, ב־API ובתהליכי SQL קיימים.
+How I can help|Чем могу помочь|איך אוכל לעזור
+Selected projects|Избранные проекты|פרויקטים נבחרים
+Commercial project|Коммерческий проект|פרויקט מסחרי
+Personal projects · Local demos|Личные проекты · Локальные демонстрации|פרויקטים אישיים · הדגמות מקומיות
+About me|Обо мне|קצת עליי
+Get in touch|Связаться|יצירת קשר
+APIs & automation|API и автоматизация|API ואוטומציה
+Color theme|Цветовая тема|ערכת נושא
+Auto|Авто|אוטומטי
+Day|День|יום
+Night|Ночь|לילה
+Day theme is on.|Включена дневная тема.|ערכת הנושא הבהירה פועלת.
+Night theme is on.|Включена ночная тема.|ערכת הנושא הכהה פועלת.
+A necessary cookie remembers your consent choice. With your permission, this site can also remember your accessibility and theme settings in this browser. No analytics or advertising tools are enabled.|Необходимый cookie запоминает ваш выбор согласия. С вашего разрешения сайт также сохраняет в этом браузере настройки доступности и темы. Аналитика и рекламные инструменты не подключены.|עוגייה הכרחית זוכרת את בחירתכם. באישורכם, האתר יכול לזכור בדפדפן זה גם הגדרות נגישות וערכת נושא. אין כלי ניתוח שימוש או פרסום.
+Remember display preferences|Запоминать настройки отображения|שמירת הגדרות תצוגה
+Optional local storage remembers the day, night or system theme, text size, contrast, spacing, link styling and drone settings between visits. These settings are not sent to a server.|Необязательное локальное хранилище запоминает дневную, ночную или системную тему, размер текста, контраст, интервалы, подчёркивание ссылок и настройки дрона между посещениями. Эти настройки не отправляются на сервер.|האחסון המקומי שומר, באישורכם, בחירה בערכת נושא בהירה, כהה או אוטומטית, גודל טקסט, ניגודיות, ריווח, הדגשת קישורים והגדרות הרחפן בין ביקורים. ההגדרות אינן נשלחות לשרת.
+Your consent choice is kept for six months. Switching to necessary only removes saved display preferences. Theme and accessibility controls still work during the current visit.|Выбор согласия хранится шесть месяцев. Переход на «Только необходимые» удаляет сохранённые настройки отображения. Управление темой и доступностью продолжает работать в текущем посещении.|הבחירה נשמרת למשך שישה חודשים. מעבר לעוגיות הכרחיות בלבד מוחק הגדרות תצוגה שמורות. בקרי ערכת הנושא והנגישות ממשיכים לפעול בביקור הנוכחי.
+There are no analytics or advertising trackers. The necessary cookie sofia_portfolio_consent stores your choice for 180 days. Only with your permission, local storage saves accessibility, motion and theme preferences under sofia-accessibility, sofia-motion-paused and sofia-theme. Withdrawing permission removes these saved preferences.|Аналитические и рекламные трекеры отсутствуют. Необходимый cookie sofia_portfolio_consent хранит ваш выбор 180 дней. Только с вашего разрешения локальное хранилище сохраняет настройки доступности, движения и темы под ключами sofia-accessibility, sofia-motion-paused и sofia-theme. Отзыв разрешения удаляет эти сохранённые настройки.|אין כלי מעקב לצורכי ניתוח שימוש או פרסום. העוגייה ההכרחית sofia_portfolio_consent שומרת את בחירתכם למשך 180 ימים. רק באישורכם, האחסון המקומי שומר הגדרות נגישות, תנועה וערכת נושא תחת sofia-accessibility, sofia-motion-paused ו־sofia-theme. ביטול האישור מוחק הגדרות שמורות אלה.
+Existing .NET and Umbraco sites|Доработка .NET и Umbraco|תיקונים ופיתוח ב־.NET וב־Umbraco
+SQL queries and stored procedures|SQL-запросы и хранимые процедуры|שאילתות ופרוצדורות SQL
+API integrations and automation|Интеграции API и автоматизация|חיבורי API ואוטומציה
+One of my first large projects, which I still develop in my free time. I like the idea of turning habits into a game.|Один из моих первых крупных проектов, который я до сих пор развиваю в свободное время. Мне нравится идея превращать привычки в игру.|זה אחד הפרויקטים הגדולים הראשונים שלי, ואני ממשיכה לפתח אותו בזמני הפנוי. אני אוהבת את הרעיון של להפוך הרגלים למשחק.
+Why I keep building it|Почему я продолжаю этот проект|למה אני ממשיכה לפתח אותו
+I like Life RPG because it turns habits into a game. It was one of my first large projects, and I still work on it in my free time.|Мне нравится Life RPG за идею превращать привычки в игру. Это один из моих первых крупных проектов, и я продолжаю развивать его в свободное время.|אני אוהבת את Life RPG כי הוא הופך הרגלים למשחק. זה אחד הפרויקטים הגדולים הראשונים שלי, ואני ממשיכה לפתח אותו בזמני הפנוי.
+I didn’t have a clear vision at the beginning, which made development harder. I’m proud of how far it has come.|В начале у меня не было чёткого видения, и из-за этого разработка давалась сложнее. Сейчас я горжусь тем, что получилось.|בהתחלה לא היה לי כיוון ברור, וזה הקשה על הפיתוח. היום אני גאה במה שבניתי.
+Night theme|Ночная тема|ערכת נושא כהה
+Selected work|Проекты и опыт|עבודות נבחרות
+Personal projects|Личные проекты|פרויקטים אישיים
+Wave to Sofia|Помахать Софии|לנופף לסופיה
+Sofia waves hello.|София машет вам рукой.|סופיה מנופפת לשלום.
+Hello from Sofia. Animation is off.|Привет от Софии. Анимация отключена.|שלום מסופיה. האנימציה כבויה.
+Play animation|Посмотреть анимацию|הפעלת אנימציה
+Stop animation|Остановить анимацию|עצירת אנימציה
+Animations are paused.|Анимация остановлена.|האנימציות מושהות.
+Sofia is reading the screen.|София читает информацию на экране.|סופיה קוראת את המידע על המסך.
+Home|Главная|ראשי
+All projects|Все проекты|כל הפרויקטים
+Projects · Sofia Museichuk|Проекты · София Мусейчук|פרויקטים · סופיה מוסייצ׳וק
+About Sofia · Sofia Museichuk|Обо мне · София Мусейчук|עליי · סופיה מוסייצ׳וק
+Contact Sofia · Sofia Museichuk|Контакты · София Мусейчук|יצירת קשר · סופיה מוסייצ׳וק
+Experience|Опыт работы|ניסיון מקצועי
+Software you can explore.|Приложения, которые можно изучить.|תוכנה שאפשר לנסות ולהכיר.
+From a habit-building RPG to an insurance workspace: interfaces, business rules and the systems behind them.|От RPG для привычек до рабочего места страхового агента: интерфейсы, бизнес-правила и системы за ними.|ממשחק לפיתוח הרגלים ועד סביבת עבודה לסוכני ביטוח: הממשקים, הכללים העסקיים והמערכות שמאחוריהם.
+Explore projects|Изучить проекты|היכרות עם הפרויקטים
+Try the demos|Открыть демонстрации|לנסות את ההדגמות
+Explore the engineering|Посмотреть инженерные решения|לקרוא על הפיתוח
+Commercial experience|Коммерческий опыт|ניסיון מסחרי
+Try a working project|Попробуйте в действии|אפשר לנסות בעצמכם
+Live browser demo|Рабочее браузерное демо|הדגמה פעילה בדפדפן
+Daily habits become quests, XP and a character that grows with you.|Повседневные привычки становятся заданиями, опытом и развитием персонажа.|הרגלים יומיומיים הופכים למשימות, נקודות ניסיון ודמות שמתפתחת איתכם.
+A personal project I keep developing: a playable habit RPG with character creation, daily quests and a reading story.|Личный проект, который я продолжаю развивать: RPG для привычек с созданием персонажа, ежедневными заданиями и историей о чтении.|פרויקט אישי שאני ממשיכה לפתח: משחק לפיתוח הרגלים עם יצירת דמות, משימות יומיות וסיפור שמתקדם דרך קריאה.
+In the code: an offline sync queue, retry-safe operations and server-validated progression.|В коде: очередь офлайн-синхронизации, защита от повторного выполнения операций и проверка прогресса на сервере.|בקוד: תור סנכרון לעבודה ללא חיבור, טיפול בטוח בניסיונות חוזרים ובדיקת ההתקדמות בשרת.
+The public demo saves progress on your device; cloud sync and AI features need the backend.|Публичное демо сохраняет прогресс на устройстве; облачной синхронизации и AI-функциям нужен бэкенд.|ההדגמה שומרת את ההתקדמות במכשיר. סנכרון לענן ותכונות AI דורשים שרת פעיל.
+Play the demo|Открыть игру|לנסות את המשחק
+Interactive browser simulation|Интерактивная браузерная симуляция|סימולציה אינטראקטיבית בדפדפן
+CoverDesk & Insurance API|CoverDesk и страховой API|CoverDesk וממשק API לביטוח
+From a customer record to coverage, follow-ups and policy history.|От карточки клиента к полисам, последующим обращениям и истории изменений.|מכרטיס לקוח לפוליסות, משימות מעקב והיסטוריית שינויים.
+An insurance workspace with agent and viewer roles, customer records, policy changes and an audit trail.|Рабочее место страхового агента: роли агента и наблюдателя, карточки клиентов, изменения полисов и журнал действий.|סביבת עבודה לסוכני ביטוח עם הרשאות סוכן וצפייה, כרטיסי לקוח, עדכון פוליסות ויומן פעולות.
+The related .NET API handles duplicate requests, conflicting updates and policy rules.|Связанный .NET API обрабатывает повторные запросы, конфликтующие изменения и правила работы с полисами.|ממשק ה־API הנלווה ב־.NET מטפל בבקשות חוזרות, בעדכונים מתנגשים ובכללים של ניהול הפוליסות.
+The hosted workspace uses fictional data and resets on refresh. It does not connect to the .NET API.|Онлайн-демо использует вымышленные данные и сбрасывается при обновлении. Подключения к .NET API в нём нет.|ההדגמה משתמשת בנתונים בדויים ומתאפסת ברענון. היא אינה מחוברת לממשק ה־API של .NET.
+Explore the workspace|Открыть рабочее место|לפתוח את סביבת העבודה
+Engineering & product design|Инженерия и продуктовые решения|פיתוח ותכנון מוצר
+Local developer tool|Локальный инструмент разработчика|כלי פיתוח מקומי
+Trace a SQL procedure back to the C# code that calls it.|Проследить путь от SQL-процедуры до вызывающего её кода C#.|למצוא איזה קוד C# קורא לפרוצדורת SQL.
+A queryable dependency map for mixed C#, SQL and Umbraco systems, with a dashboard and tools for coding agents.|Карта зависимостей систем на C#, SQL и Umbraco с поиском, дашбордом и инструментами для AI-агентов разработки.|מפת תלויות שניתנת לחיפוש במערכות שמשלבות C#, SQL ו־Umbraco, עם ממשק עבודה וכלים לסוכני קוד.
+The indexer connects stored procedures, call sites and CMS definitions to help investigate a change.|Индексатор связывает хранимые процедуры, места вызова и определения CMS, помогая разобраться перед изменением.|האינדקס מקשר בין פרוצדורות, מקומות הקריאה והגדרות CMS כדי לבדוק את ההשפעה של שינוי.
+Multilingual application prototype|Прототип многоязычного приложения|אב־טיפוס לאפליקציה רב־לשונית
+A Hebrew letter, a plain-language explanation and a checklist of next steps.|Письмо на иврите, понятное объяснение и список следующих действий.|מכתב בעברית, הסבר בשפה פשוטה ורשימת צעדים להמשך.
+A guide to Israeli official letters with four interface languages, Hebrew RTL, a glossary and action checklists.|Помощник для понимания официальных писем в Израиле: четыре языка интерфейса, RTL для иврита, словарь и списки действий.|מדריך למכתבים רשמיים בישראל עם ממשק בארבע שפות, תצוגה מימין לשמאל בעברית, מילון מונחים ורשימות צעדים.
+The backend projects localized content with an English fallback when a translation is missing.|Бэкенд выдаёт содержимое на выбранном языке и подставляет английский текст, если перевод отсутствует.|השרת מחזיר תוכן בשפה שנבחרה ועובר לאנגלית כשחסר תרגום.
+Official letters, explained in a language you can follow.|Официальные письма — с объяснением на понятном языке.|מכתבים רשמיים, עם הסבר בשפה שמבינים.
+Help people who struggle with Hebrew bureaucratic mail identify a letter, understand its sections and see what to do next.|Помочь тем, кому трудно читать бюрократические письма на иврите: определить тип письма, понять разделы и дальнейшие действия.|לעזור למי שמתקשים לקרוא מכתבים רשמיים בעברית לזהות את המכתב, להבין את הסעיפים ולדעת מה הצעד הבא.
+A personal full-stack project: the React interface, multilingual content model and layered .NET API.|Личный full-stack проект: интерфейс на React, многоязычная модель содержимого и многослойный .NET API.|פרויקט Full-stack אישי: ממשק React, מודל תוכן רב־לשוני וממשק API ב־.NET עם הפרדה לשכבות.
+Browse a curated letter catalog, identify the issuing authority, read a section-by-section explanation and track an action checklist on the device.|Выбрать письмо из подготовленного каталога, определить отправителя, прочитать пояснения по разделам и отмечать действия на устройстве.|בוחרים מכתב מהקטלוג, מזהים את הרשות השולחת, קוראים הסבר לכל סעיף ומסמנים צעדים ברשימה שנשמרת במכשיר.
+The interface supports English, Hebrew, Russian and Ukrainian, including RTL. Original Hebrew section labels stay visible alongside the explanation.|Интерфейс поддерживает английский, иврит, русский и украинский, включая RTL. Исходные заголовки на иврите видны рядом с объяснением.|הממשק תומך באנגלית, עברית, רוסית ואוקראינית, כולל תצוגה מימין לשמאל. כותרות הסעיפים בעברית נשארות לצד ההסבר.
+The service layer selects the requested language and falls back to English for missing content. It is a curated guide, not a document scanner.|Сервисный слой выбирает нужный язык и использует английский для недостающих текстов. Это подготовленный справочник, без сканирования документов.|שכבת השירות בוחרת את השפה ומחזירה אנגלית כשחסר תוכן מתורגם. זהו מדריך עם תוכן ערוך; הוא אינו סורק מסמכים.
+The frontend is deployed on Vercel. On 21 November 2026 the public catalog could not reach its API, so this portfolio does not offer it as a working live demo.|Фронтенд размещён в Vercel. При проверке 21 ноября 2026 каталог не смог подключиться к API, поэтому я не предлагаю его здесь как рабочее онлайн-демо.|הממשק פורסם ב־Vercel. בבדיקה ב־21 בנובמבר 2026 הקטלוג לא הצליח להתחבר ל־API, ולכן הוא אינו מוצג כאן כהדגמה פעילה.
+The screenshot records the earlier working interface. Full Ukrainian content is still incomplete; missing translations can fall back to English.|Скриншот показывает ранее работавший интерфейс. Полный перевод содержимого на украинский ещё не завершён; недостающие тексты могут отображаться на английском.|הצילום מציג את הממשק כפי שפעל בבדיקה קודמת. תרגום התוכן לאוקראינית עדיין אינו מלא; טקסטים חסרים עשויים להופיע באנגלית.
+This project provides educational explanations, not personalized legal, tax or immigration advice.|Проект содержит справочные объяснения, без индивидуальных юридических, налоговых или иммиграционных консультаций.|הפרויקט מספק הסברים כלליים ואינו נותן ייעוץ משפטי, ייעוץ מס או ייעוץ הגירה אישי.
+Life RPG: the live sanctuary, daily quests and character progress. Browser demo, captured 21 November 2026.|Life RPG: игровой экран, ежедневные задания и прогресс персонажа. Браузерное демо, снимок от 21 ноября 2026.|Life RPG: מסך המשחק, משימות יומיות והתקדמות הדמות. הדגמה בדפדפן, צילום מ־21 בנובמבר 2026.
+CoverDesk: customer coverage and follow-ups using fictional sample data. Browser simulation, captured 21 November 2026.|CoverDesk: полисы клиентов и последующие обращения на вымышленных данных. Браузерная симуляция, снимок от 21 ноября 2026.|CoverDesk: כיסוי ביטוחי ומשימות מעקב בנתונים בדויים. סימולציה בדפדפן, צילום מ־21 בנובמבר 2026.
+Mikhtav: a letter explanation and local action checklist, captured 7 November 2026. This is an earlier demonstration, not a currently working hosted API.|Mikhtav: пояснение письма и список действий на устройстве, снимок от 7 ноября 2026. Это более ранняя демонстрация, без подтверждения работающего API сейчас.|Mikhtav: הסבר למכתב ורשימת צעדים מקומית, צילום מ־7 בנובמבר 2026. זו הדגמה קודמת, ולא אישור לכך שה־API פועל כעת.
+The Starlit Library: a reading goal, session length and a story restored through five reading days. Live browser demo.|The Starlit Library: цель чтения, длительность занятий и история, которая развивается за пять дней чтения. Рабочее браузерное демо.|The Starlit Library: יעד קריאה, משך מפגש וסיפור שמתקדם בחמישה ימי קריאה. הדגמה פעילה בדפדפן.
+Full-stack habit RPG with offline-first state, server-validated progression and a live browser demo.|Full-stack RPG для привычек: офлайн-состояние, проверка прогресса на сервере и рабочее браузерное демо.|משחק Full-stack לפיתוח הרגלים, עם מצב מקומי, בדיקת התקדמות בשרת והדגמה פעילה בדפדפן.
+I build the game interface, progression rules and .NET backend, and keep developing the project in my free time.|Я разрабатываю игровой интерфейс, правила прогресса и .NET-бэкенд и продолжаю работать над проектом в свободное время.|אני מפתחת את ממשק המשחק, כללי ההתקדמות ושרת ה־.NET, וממשיכה לעבוד על הפרויקט בזמני הפנוי.
+The browser demo includes daily quests, character customization, XP and a reading chapter that restores a library over five reading days.|Браузерное демо включает ежедневные задания, настройку персонажа, опыт и главу о восстановлении библиотеки за пять дней чтения.|ההדגמה כוללת משימות יומיות, התאמה אישית של הדמות, נקודות ניסיון ופרק שבו משקמים ספרייה דרך חמישה ימי קריאה.
+The repository also contains a persisted sync queue with stable operation IDs, conflict handling and a .NET API that validates progression.|В репозитории также есть сохраняемая очередь синхронизации со стабильными ID операций, обработкой конфликтов и .NET API с проверкой прогресса.|המאגר כולל גם תור סנכרון שנשמר בין הפעלות, מזהי פעולה קבועים, טיפול בהתנגשויות וממשק API ב־.NET שבודק את ההתקדמות.
+The live demo was opened on 21 November 2026 and its sanctuary and reading chapter were inspected. It stores progress locally; these screens do not verify hosted authentication, cloud sync or AI services.|21 ноября 2026 я проверила рабочее демо, игровой экран и главу о чтении. Прогресс сохраняется локально; эти экраны не подтверждают работу серверной авторизации, облачной синхронизации или AI-сервисов.|ב־21 בנובמבר 2026 נבדקו ההדגמה הפעילה, מסך המשחק ופרק הקריאה. ההתקדמות נשמרת מקומית; המסכים האלה אינם מאמתים הזדהות בשרת, סנכרון לענן או שירותי AI.
+Policy details and activity history in the CoverDesk browser simulation. Fictional sample customer.|Детали полиса и история действий в браузерной симуляции CoverDesk. Вымышленный клиент.|פרטי פוליסה והיסטוריית פעולות בסימולציית CoverDesk בדפדפן. לקוח לדוגמה בנתונים בדויים.
+CoverDesk & Insurance API · Sofia Museichuk|CoverDesk и страховой API · София Мусейчук|CoverDesk וממשק API לביטוח · סופיה מוסייצ׳וק
+Full-stack apps, developer tools and commercial .NET delivery.|Full-stack приложения, инструменты разработчика и коммерческая разработка на .NET.|אפליקציות Full-stack, כלי פיתוח וניסיון מסחרי ב־.NET.
+How I work|Как я работаю|איך אני עובדת
+and what matters to me.|и что мне важно.|ומה חשוב לי.

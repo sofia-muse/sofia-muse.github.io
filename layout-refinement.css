@@ -157,3 +157,77 @@
  @media(max-width:760px){.enquiry-aside{padding-block-start:0}}
 }
 @layer responsive {@media(max-width:980px){.enquiry-layout{grid-template-columns:minmax(0,1fr)}.enquiry-aside{padding-block-start:0}}}
+
+/* Let the work and Sofia's name carry the hierarchy, rather than repeated panels. */
+@layer responsive {
+ .hero h1.hero-name{font-family:var(--sans);font-size:clamp(2.5rem,5.4vw,4rem);font-weight:650;line-height:1.08;letter-spacing:-.035em;color:var(--ink);margin:0;max-inline-size:14ch;text-wrap:balance;overflow-wrap:normal}
+ html[lang=he] .hero h1.hero-name{font-family:var(--sans);letter-spacing:0;line-height:1.18;text-align:start}
+ .hero-specialization{font:400 clamp(1.125rem,1.7vw,1.375rem)/1.5 var(--sans);color:var(--ink);margin-block:18px 0;max-inline-size:42ch}
+ .hero .career-summary{margin-top:20px;max-inline-size:54ch}
+ .hero .career-summary li{font-size:.875rem;line-height:1.7}
+ .hero-description{max-inline-size:52ch;font-size:1rem;line-height:1.75}
+ .hero-copy .profile-links{gap:16px 24px;margin-top:28px}
+ .section-heading h2 em,.about-grid h2 em,.contact-heading h2 em{color:inherit}
+ .section-heading>.eyebrow,.commercial-summary .eyebrow,.project-showcase>.eyebrow,.project-feedback>.eyebrow,.about-grid .eyebrow{font-size:.875rem;font-weight:500;letter-spacing:0;color:var(--muted)}
+ .service-stack{color:var(--muted);font-size:.8125rem;line-height:1.7}
+ .service-card{padding:28px 0 0;border:0;border-top:1px solid var(--line);border-radius:0;background:none;box-shadow:none}
+ .service-card h3{font-size:1.25rem;line-height:1.4;margin:16px 0;min-height:0}
+ .service-card .project-action{padding-top:24px;min-height:44px}
+ .project-process{gap:32px;margin-top:48px;padding-top:28px}
+ .project-process li>span{display:none}
+ .project-process h3{font-weight:500}
+ .project-process p{max-inline-size:34ch}
+ .project-process li{display:block}
+ .featured-project,.dashboard-project,.note-card,.showcase-card{box-shadow:none}
+ .featured-project:hover,.dashboard-project:hover,.note-card:hover,.showcase-card:hover{box-shadow:none;border-color:var(--line)}
+ .button:not(:disabled):hover{transform:none}
+ @media(min-width:761px){.service-card h3{min-height:2.8em}}
+ @media(max-width:900px){.freelance-grid{grid-template-columns:1fr}.service-card h3{min-height:0}.service-card>p:not(.service-stack){max-inline-size:64ch}.service-card .project-action{margin-top:0}.project-process{gap:24px}}
+ @media(max-width:760px){.hero h1.hero-name{font-size:clamp(2.125rem,9vw,3.25rem)}.hero-specialization{margin-top:14px}.project-process{grid-template-columns:1fr;gap:24px}.project-process p{max-inline-size:54ch}.service-card{padding-top:24px}}
+}
+
+/* Three deliberate header groups: identity, page navigation, visitor options. */
+@layer responsive {
+ .site-header.header-structured.wrap{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;column-gap:32px;row-gap:14px;padding-block:16px}
+ .site-header.header-structured .header-brand{grid-column:1;grid-row:1;min-width:0;min-height:44px;justify-content:center;gap:5px}
+ .site-header.header-structured .brand-role{font-size:.75rem;letter-spacing:0;line-height:1.4}
+ .site-header.header-structured .header-tools{display:contents}
+ .site-header.header-structured .header-tools>nav{grid-column:2;grid-row:1;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 22px;margin:0;padding:0;min-width:0}
+ .site-header.header-structured nav a{min-height:44px;padding:8px 0;font-size:.875rem;line-height:1.4;white-space:normal;text-align:center}
+ .site-header.header-structured nav a.header-contact{min-height:44px;padding:10px 16px;border-radius:6px}
+ .site-header.header-structured .header-options{grid-column:3;grid-row:1;justify-self:end;display:flex;align-items:center;justify-content:flex-end;flex-wrap:nowrap;gap:16px;min-width:0;padding-inline-start:24px;border-inline-start:1px solid var(--line)}
+ .site-header.header-structured .header-options .language-switcher{display:flex;grid-column:auto;grid-row:auto;justify-self:auto;align-items:center;flex-wrap:nowrap;gap:12px;padding:0;border:0;min-width:0;max-width:100%}
+ .site-header.header-structured .language-switcher a{min-height:44px;min-inline-size:44px;justify-content:center;font-size:.75rem;padding:8px 0}
+ .site-header.header-structured .header-options .theme-control{grid-column:auto;grid-row:auto;justify-self:auto;margin:0;flex-shrink:0}
+ .site-header.header-structured #language-select{display:none;min-height:44px;max-width:100%;padding:8px 4px;border:0;border-bottom:1px solid var(--line);border-radius:0;background:transparent;color:var(--ink);font:400 .8125rem/1.4 var(--sans)}
+ @media(max-width:1250px){
+  .site-header.header-structured.wrap{grid-template-columns:minmax(0,1fr) auto;column-gap:24px}
+  .site-header.header-structured .header-tools>nav{grid-column:1/-1;grid-row:2;justify-content:flex-start;gap:12px 28px;border-top:1px solid var(--line);padding-top:12px}
+  .site-header.header-structured .header-options{grid-column:2;grid-row:1;border:0;padding:0}
+  .site-header.header-structured .brand-role{display:block}
+ }
+ @media(max-width:760px){
+  .site-header.header-structured.wrap{column-gap:12px;row-gap:10px;padding-inline:20px;padding-block:10px}
+  .site-header.header-structured .header-brand{gap:0}
+  .site-header.header-structured .brand-role{display:none}
+  .site-header.header-structured .header-options{gap:10px}
+  .site-header.header-structured .language-switcher a{display:none}
+  .site-header.header-structured #language-select{display:block;width:94px}
+  .site-header.header-structured .header-tools>nav{justify-content:space-between;gap:4px 12px;padding-top:8px;grid-row:2}
+  .site-header.header-structured nav a{font-size:.8125rem;min-height:44px;padding-block:10px}
+  .site-header.header-structured nav a.header-contact{padding:10px 12px}
+ }
+ html[data-text-size] .site-header.header-structured.wrap{grid-template-columns:minmax(0,1fr) auto;column-gap:24px}
+ html[data-text-size] .site-header.header-structured .header-options{grid-column:2;grid-row:1;border:0;padding:0}
+ html[data-text-size] .site-header.header-structured .header-tools>nav{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;justify-content:flex-start;gap:8px 24px;padding-top:10px;border-top:1px solid var(--line)}
+ html[data-text-size] .site-header.header-structured .language-switcher a{display:none}
+ html[data-text-size] .site-header.header-structured #language-select{display:block;width:7em}
+ @media(max-width:480px){
+  html[data-text-size] .site-header.header-structured.wrap{grid-template-columns:1fr;row-gap:8px}
+  html[data-text-size] .site-header.header-structured .header-brand{grid-column:1;grid-row:1}
+  html[data-text-size] .site-header.header-structured .header-options{grid-column:1;grid-row:2;justify-self:start;justify-content:flex-start;max-width:100%}
+  html[data-text-size] .site-header.header-structured .header-tools>nav{grid-column:1;grid-row:3;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 12px}
+  html[data-text-size] .site-header.header-structured nav a{min-width:0;overflow-wrap:anywhere}
+ }
+ @media print{.site-header.header-structured.wrap{display:none}}
+}

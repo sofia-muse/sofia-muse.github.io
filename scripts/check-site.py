@@ -13,7 +13,9 @@ class Page(HTMLParser):
   for key in ('src','href'):
    url=a.get(key,'')
    if url.startswith(('/','#')) and not url.startswith('//'):self.urls.append(url)
-files=[root/'index.html']+[root/lang/'index.html' for lang in ('uk','ru','he')]+list((root/'projects').glob('*/index.html'))+[root/r/'index.html' for r in ('privacy','accessibility')]+[p for lang in ('uk','ru','he') for p in (root/lang).rglob('index.html') if p!=root/lang/'index.html']
+import json
+routes=['/']+[page['route'] for page in json.loads((root/'localization/pages.json').read_text('utf-8'))]
+files=[root/((('' if lang=='en' else lang+'/')+route.lstrip('/')))/'index.html' for lang in ('en','uk','ru','he') for route in routes]
 parsed={}
 for file in files:
  p=Page();p.feed(file.read_text(encoding='utf-8'));parsed[file.resolve()]=p
@@ -31,7 +33,7 @@ print(f'{len(parsed)} pages: unique IDs, single H1, ARIA references, local asset
 import re
 from xml.etree import ElementTree as ET
 urls={e.text for e in ET.parse(root/'sitemap.xml').iter('{http://www.sitemaps.org/schemas/sitemap/0.9}loc')}
-assert len(urls)==28
+assert len(urls)==len(routes)*4
 for file in parsed:
  s=file.read_text(encoding='utf-8');route='/' + file.parent.relative_to(root.resolve()).as_posix().strip('.')
  route=route.rstrip('/')+'/' if route!='/' else '/'
@@ -45,4 +47,13 @@ for file in parsed:
   base=re.sub(r'^/(uk|ru|he)/','/',route)
   expected=('' if target_lang=='en' else '/'+target_lang)+base
   assert link==expected,(file,target_lang,link,expected)
-print('Canonical, hreflang, language destinations and 28-entry sitemap OK')
+print(f'Canonical, hreflang, language destinations and {len(urls)}-entry sitemap OK')
+
+# Each page owns only the artwork/form code that it actually uses.
+for file in parsed:
+ source=file.read_text('utf-8')
+ for marker,asset in [('.desk-reading-scene','desk-reading.js'),('.bench-character','bench-character.js'),('.rooftop-actor','rooftop-character.js')]:
+  css_class=marker[1:]
+  assert (f'class="{css_class}"' in source)==(f'src="/{asset}' in source),(file,asset)
+ assert ('id="project-enquiry"' in source)==('src="/freelance.js' in source),(file,'form controller')
+print('Scene ownership and contact-form script loading OK')

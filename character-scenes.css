@@ -1,0 +1,76 @@
+/* Each illustration is a stable 2:3 window onto a four-frame scene sheet. */
+@layer responsive {
+ .sofia-scene{
+  --scene-width:240px;
+  display:block;
+  position:relative;
+  flex-shrink:0;
+  inline-size:min(100%,var(--scene-width));
+  aspect-ratio:2/3;
+  margin:0;
+  padding:0;
+  border:0;
+  border-radius:10px;
+  overflow:hidden;
+  background:transparent;
+  box-shadow:none;
+  isolation:isolate;
+ }
+ .sofia-scene .scene-art{
+  display:block;
+  position:absolute;
+  inset:0;
+  inline-size:100%;
+  block-size:100%;
+  background-repeat:no-repeat;
+  background-size:200% 200%;
+  background-position:var(--scene-frame-x,0%) var(--scene-frame-y,0%);
+  animation:none;
+  transition:none;
+  transform:none;
+ }
+ .sofia-scene[data-scene=rooftop] .scene-art{background-image:url('/assets/scenes/rooftop-night.webp')}
+ .sofia-scene[data-scene=desk] .scene-art{background-image:url('/assets/scenes/desk-night.webp')}
+ .sofia-scene[data-scene=bench] .scene-art{background-image:url('/assets/scenes/bench-night.webp')}
+ html[data-theme=day] .sofia-scene[data-scene=rooftop] .scene-art{background-image:url('/assets/scenes/rooftop-day.webp')}
+ html[data-theme=day] .sofia-scene[data-scene=desk] .scene-art{background-image:url('/assets/scenes/desk-day.webp')}
+ html[data-theme=day] .sofia-scene[data-scene=bench] .scene-art{background-image:url('/assets/scenes/bench-day.webp')}
+ /* Suppress image requests until the controller has observed the secondary scene. */
+ .sofia-scene:not([data-scene-ready]) .scene-art{background-image:none!important}
+
+ .scene-rooftop{--scene-width:300px}
+ .hero-grid:has(.scene-rooftop){grid-template-columns:minmax(0,1fr) minmax(240px,300px);gap:clamp(28px,4vw,56px);align-items:center}
+ .hero-grid>.welcome-guide:has(.scene-rooftop){display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-inline-size:0;max-inline-size:100%;padding:0;margin:0}
+ .welcome-guide:has(.scene-rooftop) .character-routes{justify-content:center;margin:0;gap:8px 16px}
+
+ .work-heading-layout{display:grid;grid-template-columns:minmax(0,1fr) 220px;align-items:center;gap:clamp(24px,4vw,56px);margin-block-end:40px;min-inline-size:0}
+ .work-heading-layout>.section-heading{margin:0;min-inline-size:0}
+ .work-heading-layout>.scene-desk{--scene-width:220px;justify-self:end}
+ .work-heading-layout .section-heading>p:last-child:not(.eyebrow){max-inline-size:58ch}
+
+ .about-character:has(.scene-bench){display:flex;flex-direction:column;align-items:flex-start;gap:16px;inline-size:100%;max-inline-size:100%;margin-block-start:28px;filter:none}
+ html[data-theme=day]:not(.a11y-contrast) .about-character:has(.scene-bench){filter:none}
+ .scene-bench{--scene-width:240px}
+ .about-character:has(.scene-bench)>button{margin:0;max-inline-size:100%;min-block-size:44px;padding-block:8px}
+
+ @media(min-width:600px) and (max-width:900px){
+  .work-heading-layout{grid-template-columns:minmax(0,1fr) 140px;gap:24px;margin-block-end:32px}
+  .work-heading-layout>.scene-desk{--scene-width:140px}
+ }
+ @media(max-width:760px){
+  .hero-grid:has(.scene-rooftop){grid-template-columns:minmax(0,1fr);gap:28px}
+  .scene-rooftop{--scene-width:220px}
+  .hero-grid>.welcome-guide:has(.scene-rooftop){align-items:center;justify-self:center;inline-size:100%;gap:12px}
+  .scene-bench{--scene-width:200px}
+  .about-character:has(.scene-bench){gap:12px;margin-block-start:24px}
+ }
+ @media(max-width:599px){
+  .work-heading-layout{grid-template-columns:minmax(0,1fr);gap:24px;margin-block-end:32px}
+  .work-heading-layout>.scene-desk{--scene-width:180px;justify-self:center}
+ }
+ @media print{
+  .sofia-scene{display:none}
+  .hero-grid:has(.scene-rooftop),.work-heading-layout{grid-template-columns:1fr}
+  .work-heading-layout{margin-block-end:24px}
+ }
+}

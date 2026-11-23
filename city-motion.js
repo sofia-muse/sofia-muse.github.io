@@ -1,5 +1,13 @@
 'use strict';
 (()=>{
+ const clouds=document.querySelector('.rooftop-clouds');
+ if(clouds){
+  const reducedClouds=matchMedia('(prefers-reduced-motion: reduce)');let cloudVisible=false;
+  const syncClouds=()=>clouds.classList.toggle('is-running',cloudVisible&&!document.hidden&&!reducedClouds.matches&&!document.documentElement.classList.contains('motion-paused'));
+  if('IntersectionObserver' in window)new IntersectionObserver(entries=>{cloudVisible=entries[0].isIntersecting;syncClouds();}).observe(clouds);
+  else{cloudVisible=true;syncClouds();}
+  document.addEventListener('visibilitychange',syncClouds);window.addEventListener('portfolio-motion-change',syncClouds);reducedClouds.addEventListener('change',syncClouds);
+ }
  const reduce=matchMedia('(prefers-reduced-motion: reduce)'),scenes=[...document.querySelectorAll('.hero,.about-section')],visible=new Set();let queued=false;
  const allowed=()=>innerWidth>760&&!reduce.matches&&!document.hidden&&!document.documentElement.classList.contains('motion-paused');
  scenes.forEach(scene=>{const light=document.createElement('span');light.className='city-light';light.setAttribute('aria-hidden','true');scene.append(light);});

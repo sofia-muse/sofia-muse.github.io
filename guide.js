@@ -9,42 +9,17 @@
  let paused=document.documentElement.classList.contains("motion-paused");
  motionToggle.setAttribute("aria-pressed",String(paused));
  motionToggle.textContent=t(paused?"Resume motion":"Pause motion");
- const timers=new Map();
- const visible=new Set();
- const characters=[...document.querySelectorAll('[data-character=welcome]')];
  const canMove=()=>!motion.matches&&!paused&&!document.hidden;
- window.addEventListener('portfolio-motion-change',()=>{paused=document.documentElement.classList.contains('motion-paused');motionToggle.setAttribute('aria-pressed',String(paused));motionToggle.textContent=t(paused?'Resume motion':'Pause motion');if(paused)halt();});
- const blends=new Map();
- const lastGreeting=new Map();
- function clearBlend(element){const blend=blends.get(element);if(!blend)return;clearTimeout(blend.timer);element.style.backgroundPosition=blend.target;blend.layer.style.transition='none';blend.layer.style.opacity='0';blends.delete(element);}
- function frame(element,n,smooth=false){
-  const cols=element.dataset.character==='welcome'?4:2;
-  const target=`${(n%cols)*100/(cols-1)}% ${Math.floor(n/cols)*100}%`;
-  clearBlend(element);element.dataset.animationFrame=String(n);
-  if(!smooth||!canMove()){element.style.backgroundPosition=target;return;}
-  let layer=element.querySelector('.avatar-frame-blend');if(!layer){layer=document.createElement('span');layer.className='avatar-frame-blend';layer.setAttribute('aria-hidden','true');element.append(layer);}
-  layer.style.backgroundPosition=target;layer.style.transition='none';layer.style.opacity='0';void layer.offsetWidth;
-  layer.style.transition='opacity 110ms ease-in-out';layer.style.opacity='1';
-  blends.set(element,{layer,target,timer:setTimeout(()=>clearBlend(element),115)});
- }
- function stop(element){(timers.get(element)||[]).forEach(clearTimeout);timers.delete(element);clearBlend(element);frame(element,0);}
- function animate(element,kind='greeting'){
-  stop(element);if(!canMove())return;
-  const welcome=element.dataset.character==='welcome';
-  if(kind==='greeting'&&welcome){const now=performance.now();if(now-(lastGreeting.get(element)??-Infinity)<12000)return;lastGreeting.set(element,now);}
-  const greeting=welcome&&kind==='greeting';
-  const sequence=greeting?[0,1,2,3,2,1,0]:welcome?[4,5,6,7,0]:[1,2,3,0];
-  const ids=sequence.map((n,i)=>setTimeout(()=>frame(element,n,greeting),greeting?350+i*240:i*85));
-  ids.push(setTimeout(()=>timers.delete(element),greeting?2100:sequence.length*85+120));
-  timers.set(element,ids);
- }
- function halt(){characters.forEach(stop);}
- motionToggle.addEventListener('click',()=>{paused=!paused;document.documentElement.classList.toggle('motion-paused',paused);window.portfolioStorage.set('sofia-motion-paused',String(paused));window.dispatchEvent(new Event('portfolio-motion-change'));motionToggle.setAttribute('aria-pressed',String(paused));motionToggle.textContent=t(paused?'Resume motion':'Pause motion');if(paused)halt();});
- motion.addEventListener('change',()=>{if(motion.matches)halt();});
- document.addEventListener('visibilitychange',()=>{if(document.hidden)halt();});
- characters.forEach(el=>el.addEventListener('pointerenter',()=>{if(!timers.has(el))animate(el,'blink');}));
- if('IntersectionObserver' in window){const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){visible.add(entry.target);animate(entry.target);}else{visible.delete(entry.target);stop(entry.target);}}),{threshold:.35});characters.forEach(el=>observer.observe(el));}
- setInterval(()=>{if(canMove())visible.forEach(el=>{if(!timers.has(el))animate(el,'blink');});},7500);
+ window.addEventListener('portfolio-motion-change',()=>{
+  paused=document.documentElement.classList.contains('motion-paused');
+  motionToggle.setAttribute('aria-pressed',String(paused));
+  motionToggle.textContent=t(paused?'Resume motion':'Pause motion');
+ });
+ motionToggle.addEventListener('click',()=>{
+  paused=!paused;document.documentElement.classList.toggle('motion-paused',paused);
+  window.portfolioStorage.set('sofia-motion-paused',String(paused));
+  window.dispatchEvent(new Event('portfolio-motion-change'));
+ });
  const title=document.getElementById('guide-title');
  const copy=document.getElementById('guide-copy');
  const reaction=document.getElementById('guide-reaction');
@@ -81,9 +56,9 @@
  let flightContext=null;
  let droneHidden=false;
  let flightLayer=null;
- let flightFrame=0,positionY=null,positionX=null,targetY=0,lastFlightTime=0;
- let crossing=null,flightSide=null,scrollSettled=0,lastScrollAt=0;
- function stopFlight(){cancelAnimationFrame(flightFrame);flightFrame=0;lastFlightTime=0;flightLayer?.style.setProperty('--flight-tilt','0deg');}
+ let flightFrame=0,positionY=null,positionX=null,targetY=0,lastFlightTime=0,velocityX=0,velocityY=0;
+ let crossing=null,flightSide=null,scrollSettled=0,lastScrollAt=0,crossWakeTimer=0,recoveryTimer=0;
+ function stopFlight(resetRecovery=true){cancelAnimationFrame(flightFrame);clearTimeout(crossWakeTimer);crossWakeTimer=0;if(resetRecovery){clearTimeout(recoveryTimer);recoveryTimer=0;for(const name of ['visibility','opacity','transition'])flightLayer?.style.removeProperty(name);}flightFrame=0;lastFlightTime=0;velocityX=0;velocityY=0;flightLayer?.style.setProperty('--flight-tilt','0deg');}
  function render(entry){
   currentEntry=entry;
   const topic=topics[entry.key];current=topic?{...topic}:null;
@@ -128,7 +103,7 @@
  back.addEventListener('click',()=>{if(!history.length)return;render(history.pop());title.focus({preventScroll:true});document.getElementById('guide-body').scrollTop=0;});
  document.querySelectorAll('[data-guide-topic]').forEach(button=>button.addEventListener('click',()=>{const entry={key:button.dataset.guideTopic};if(panel.contains(button))navigate(entry);else open(button,entry);}));
  document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!panel.hidden){event.preventDefault();close();}});
- explore.addEventListener('click',()=>{const target=document.getElementById(current?.target);if(!target){const routes={'cartograph-case':'cartograph','life-rpg-case':'life-rpg','dashboard-overview':'client-dashboard','dashboard-details':'client-dashboard','production-platforms':'client-dashboard','insurance-details':'insurance-api','api-demo':'insurance-api'};const route=routes[current?.target];if(route){const lang=document.documentElement.lang;window.location.assign((lang==='en'?'':'/'+lang)+'/projects/'+route+'/#'+current.target);}return;}for(let node=target;node;node=node.parentElement){if(node.tagName==='DETAILS')node.open=true;}close(false);target.scrollIntoView({behavior:canMove()?'smooth':'auto',block:'start'});target.setAttribute('tabindex','-1');target.focus({preventScroll:true});});
+ explore.addEventListener('click',()=>{const target=document.getElementById(current?.target);if(!target){const routes={services:'/#services',work:'/projects/#work',about:'/about/#about',contact:'/contact/#contact','cartograph-case':'/projects/cartograph/#cartograph-case','life-rpg-case':'/projects/life-rpg/#life-rpg-case','dashboard-overview':'/projects/client-dashboard/#dashboard-overview','dashboard-details':'/projects/client-dashboard/#dashboard-details','production-platforms':'/projects/client-dashboard/#production-platforms','insurance-details':'/projects/insurance-api/#insurance-details','api-demo':'/projects/insurance-api/#api-demo'};const route=routes[current?.target];if(route){const lang=document.documentElement.lang;const destination=new URL((lang==='en'?'':'/'+lang)+route,window.location.href);const preference=document.documentElement.dataset.themePreference;if(preference==='day'||preference==='night')destination.searchParams.set('theme',preference);window.location.assign(destination.href);}return;}for(let node=target;node;node=node.parentElement){if(node.tagName==='DETAILS')node.open=true;}close(false);target.scrollIntoView({behavior:canMove()?'smooth':'auto',block:'start'});target.setAttribute('tabindex','-1');target.focus({preventScroll:true});});
  document.querySelectorAll('[data-skill]').forEach(button=>button.addEventListener('click',()=>{if(!panel.hidden)navigate({key:button.dataset.skill});}));
  render({key:null});
  // Fly inside the reserved side rail, with one continuous motion controller.
@@ -139,101 +114,167 @@
   ['#insurance-project','api'],['#skills-map','skills'],['#notes','projects'],
   ['#about','about'],['.stack-section','skills'],['#contact','contact']
  ].map(([selector,topic])=>({element:document.querySelector(selector),topic})).filter(stop=>stop.element);
- let flightQueued=false,lastCrossAt=performance.now();
+ let flightQueued=false,lastCrossAt=performance.now(),geometryDirty=true,occupiedBands=[];
+ let flightBounds=null,returningToRail=false;
+ const flightLimits={edge:12,settle:1500,crossInterval:35000,maxX:64,maxY:42,accelX:48,accelY:36};
+ const clamp=(value,min,max)=>Math.min(max,Math.max(min,value));
+ const droneDisabled=()=>droneHidden||document.documentElement.classList.contains('a11y-hide-drone');
+ const flightFrozen=()=>launcher.matches(':hover, :focus-visible')||document.activeElement===launcher;
+ function readFlightBounds(){
+  const width=document.documentElement.clientWidth,size=flightLayer.offsetWidth;
+  const header=document.querySelector('.site-header')?.getBoundingClientRect();
+  const banner=document.getElementById('cookie-banner');
+  const bannerTop=banner&&!banner.hidden?banner.getBoundingClientRect().top:innerHeight;
+  const top=Math.max(12,(header?.bottom||0)+20),bottom=Math.min(innerHeight,bannerTop)-size-20;
+  const wrap=document.querySelector('.services-section.wrap')||document.querySelector('.work-section.wrap');
+  const box=wrap?.getBoundingClientRect();
+  const gutter=box?Math.min(box.left,width-box.right):0;
+  return{size,width,top,bottom,left:flightLimits.edge,right:width-size-flightLimits.edge,docked:width<=760||gutter<size+24||bottom<top};
+ }
+ function collectFlightGeometry(){
+  if(!geometryDirty)return;
+  geometryDirty=false;occupiedBands=[];
+  const main=document.querySelector('main');if(!main)return;
+  const walker=document.createTreeWalker(main,NodeFilter.SHOW_TEXT),range=document.createRange();
+  function add(box){if(box.width&&box.height)occupiedBands.push([box.top+scrollY-12,box.bottom+scrollY+12]);}
+  while(walker.nextNode()){
+   const node=walker.currentNode,parent=node.parentElement;
+   if(!node.textContent.trim()||!parent||!parent.checkVisibility())continue;
+   if(parent.closest('details:not([open])')&&!parent.closest('summary'))continue;
+   range.selectNodeContents(node);for(const box of range.getClientRects())add(box);
+  }
+  main.querySelectorAll('img,[role=img],button,input,select,textarea,video,canvas,svg').forEach(element=>{if(element.checkVisibility())add(element.getBoundingClientRect());});
+  occupiedBands.sort((a,b)=>a[0]-b[0]);
+  const merged=[];
+  for(const band of occupiedBands){const previous=merged.at(-1);if(previous&&band[0]<=previous[1])previous[1]=Math.max(previous[1],band[1]);else merged.push([...band]);}
+  occupiedBands=merged;
+ }
+ function laneIsClear(y,bounds){
+  if(y<bounds.top||y+bounds.size>bounds.bottom+bounds.size)return false;
+  const start=y+scrollY,end=start+bounds.size;
+  return !occupiedBands.some(([top,bottom])=>top<end&&bottom>start);
+ }
+ function findFlightLane(bounds){
+  collectFlightGeometry();
+  const gaps=[];let cursor=bounds.top;
+  for(const [docTop,docBottom] of occupiedBands){
+   const top=docTop-scrollY,bottom=docBottom-scrollY;
+   if(bottom<=cursor)continue;if(top>bounds.bottom+bounds.size)break;
+   if(top-cursor>=bounds.size+12)gaps.push(cursor+(top-cursor-bounds.size)/2);
+   cursor=Math.max(cursor,bottom);
+  }
+  if(bounds.bottom+bounds.size-cursor>=bounds.size+12)gaps.push(cursor+(bounds.bottom-cursor)/2);
+  return gaps.filter(y=>laneIsClear(y,bounds)).sort((a,b)=>Math.abs(a-positionY)-Math.abs(b-positionY))[0]??null;
+ }
+ function cancelCrossing(bounds){
+  if(!crossing)return;
+  const nearest=Math.abs(positionX-bounds.left)<Math.abs(positionX-bounds.right)?'left':'right';
+  flightSide=nearest;crossing=null;returningToRail=false;lastCrossAt=performance.now();
+  // Hide the blocked crossing immediately, then fade back at a usable safe rail.
+  // Recovery is bounded independently of the distance or a hovered/focused launcher.
+  clearTimeout(recoveryTimer);flightLayer.style.visibility='hidden';flightLayer.style.opacity='0';
+  positionX=nearest==='left'?bounds.left:bounds.right;velocityX=0;velocityY=0;lastFlightTime=0;
+  flightLayer.style.left=`${positionX}px`;
+  recoveryTimer=setTimeout(()=>{
+   flightLayer.style.transition='opacity 120ms ease';flightLayer.style.removeProperty('visibility');flightLayer.style.removeProperty('opacity');
+   recoveryTimer=setTimeout(()=>{flightLayer.style.removeProperty('transition');recoveryTimer=0;},130);
+  },80);
+ }
+ function paintFlight(){
+  flightLayer.style.top=`${positionY}px`;flightLayer.style.left=`${positionX}px`;flightLayer.style.right='auto';
+  flightLayer.classList.toggle('is-left',positionX<flightBounds.width/2);
+  const tilt=clamp(velocityX*.07+velocityY*.015,-4,4);
+  flightLayer.style.setProperty('--flight-tilt',`${tilt.toFixed(2)}deg`);
+ }
+ function dockFlight(){
+  stopFlight();crossing=null;returningToRail=false;positionY=null;positionX=null;flightSide=null;
+  flightLayer.classList.add('is-docked');
+  for(const property of ['top','left','right','bottom','visibility'])flightLayer.style.removeProperty(property);
+ }
  function updateFlight(){
-  flightQueued=false;if(droneHidden||!panel.hidden)return;
-  // Preserve the topic while the visitor is interacting with the launcher.
-  if(launcher.matches(':hover, :focus-visible')&&flightContext)return;
-  const checkpoint=Math.max(document.querySelector('.site-header').getBoundingClientRect().bottom+40,innerHeight*.35);
+  flightQueued=false;
+  if(droneDisabled()||!panel.hidden){stopFlight();if(droneDisabled())flightLayer.hidden=true;return;}
+  if(flightFrozen()&&flightContext){stopFlight();return;}
+  const checkpoint=Math.max((document.querySelector('.site-header')?.getBoundingClientRect().bottom||0)+40,innerHeight*.35);
   const reached=chapters.filter(stop=>stop.element.getBoundingClientRect().top<=checkpoint);
   flightContext=reached.at(-1)||chapters[0];
+  if(!flightContext)return;
   launcher.dataset.context=flightContext.topic==='home'?'':flightContext.topic;
   launcher.setAttribute('aria-label',t('Open portfolio guide'));
   document.getElementById('drone-label').textContent=t('Open portfolio guide');
   launcher.hidden=false;flightLayer.hidden=false;
-  if(innerWidth<=760){stopFlight();positionY=null;positionX=null;crossing=null;flightSide=null;['top','left','right'].forEach(name=>flightLayer.style.removeProperty(name));return;}
-  const size=flightLayer.offsetHeight;
-  const pageWidth=document.documentElement.clientWidth;
-  const left=12,right=pageWidth-size-12;
+  flightBounds=readFlightBounds();
+  if(flightBounds.docked||!canMove()){dockFlight();return;}
+  flightLayer.classList.remove('is-docked');
+  const {left,right,top,bottom}=flightBounds;
   const initialSide=document.documentElement.dir==='rtl'?'left':'right';
-  const desiredSide=chapters.indexOf(flightContext)%2?(initialSide==='left'?'right':'left'):initialSide;
-  if(positionX===null){flightSide=initialSide;positionX=initialSide==='left'?left:right;}
-  positionX=Math.min(right,Math.max(left,positionX));
-  flightLayer.style.left=`${positionX}px`;flightLayer.style.right='auto';
-  const top=document.querySelector('.site-header').getBoundingClientRect().bottom+20;
-  const bottom=Math.max(top,innerHeight-size-24);
-  const box=flightContext.element.getBoundingClientRect();
-  const progress=Math.min(1,Math.max(0,(checkpoint-box.top)/Math.max(1,box.height)));
-  targetY=Math.min(bottom,Math.max(top,innerHeight*(.28+progress*.4)));
-  if(!crossing&&desiredSide!==flightSide&&performance.now()-lastScrollAt>1000&&performance.now()-lastCrossAt>30000&&canMove()){
-   const lane=findFlightLane(top,bottom,size);
-   if(lane!==null){crossing={side:desiredSide,documentY:lane+scrollY,stage:'lift'};lastCrossAt=performance.now();}
+  if(positionX===null){flightSide=initialSide;positionX=flightSide==='left'?left:right;positionY=clamp(innerHeight*.65,top,bottom);targetY=positionY;}
+  positionX=clamp(positionX,left,right);positionY=clamp(positionY,top,bottom);
+  const settled=performance.now()-lastScrollAt>=flightLimits.settle;
+  if(settled){
+   const box=flightContext.element.getBoundingClientRect();
+   const progress=clamp((checkpoint-box.top)/Math.max(1,box.height),0,1);
+   targetY=clamp(innerHeight*(.28+progress*.4),top,bottom);
+  }else{targetY=positionY;if(crossing)cancelCrossing(flightBounds);}
+  if(crossing){collectFlightGeometry();const y=crossing.documentY-scrollY;if(!laneIsClear(y,flightBounds))cancelCrossing(flightBounds);}
+  if(!crossing&&!returningToRail&&settled&&performance.now()-lastCrossAt>=flightLimits.crossInterval){
+   const lane=findFlightLane(flightBounds);
+   if(lane!==null){crossing={side:flightSide==='left'?'right':'left',documentY:lane+scrollY,stage:'lift'};lastCrossAt=performance.now();}
   }
-  if(!canMove()){stopFlight();crossing=null;positionX=flightSide==='left'?left:right;flightLayer.style.left=`${positionX}px`;positionY=Math.min(bottom,Math.max(top,innerHeight*.65));flightLayer.style.top=`${positionY}px`;return;}
-  if(positionY===null)positionY=targetY;
-  positionY=Math.min(bottom,Math.max(top,positionY));
-  flightLayer.style.top=`${positionY}px`;
+  paintFlight();
   if(!flightFrame)flightFrame=requestAnimationFrame(fly);
  }
- // Cross through visible whitespace, rather than parking over readable content.
- function findFlightLane(top,bottom,size){
-  const occupied=[];
-  const walker=document.createTreeWalker(document.querySelector('main'),NodeFilter.SHOW_TEXT);
-  const range=document.createRange();
-  while(walker.nextNode()){
-   const node=walker.currentNode;if(!node.textContent.trim()||!node.parentElement.checkVisibility())continue;
-   if(node.parentElement.closest('details:not([open])')&&!node.parentElement.closest('summary'))continue;
-   range.selectNodeContents(node);
-   for(const box of range.getClientRects())if(box.width&&box.bottom>top&&box.top<innerHeight)occupied.push([box.top-8,box.bottom+8]);
-  }
-  document.querySelectorAll('main img,main [role=img],main button,main input').forEach(element=>{
-   if(!element.checkVisibility())return;
-   const box=element.getBoundingClientRect();if(box.width&&box.height&&box.bottom>top&&box.top<innerHeight)occupied.push([box.top-8,box.bottom+8]);
-  });
-  occupied.sort((a,b)=>a[0]-b[0]);
-  let cursor=top;const gaps=[];
-  for(const [start,end] of occupied){if(start-cursor>=size+8)gaps.push(cursor+(start-cursor-size)/2);cursor=Math.max(cursor,end);}
-  if(innerHeight-24-cursor>=size+8)gaps.push(cursor+(innerHeight-24-cursor-size)/2);
-  return gaps.filter(y=>y>=top&&y<=bottom).sort((a,b)=>Math.abs(a-positionY)-Math.abs(b-positionY))[0]??null;
+ // Time-based damped steering, with bounded acceleration and speed on each axis.
+ function stepFlightAxis(position,velocity,target,dt,maxSpeed,maxAcceleration){
+  const acceleration=clamp(4*(target-position)-4*velocity,-maxAcceleration,maxAcceleration);
+  velocity=clamp(velocity+acceleration*dt,-maxSpeed,maxSpeed);
+  position+=velocity*dt;
+  if(Math.abs(target-position)<.2&&Math.abs(velocity)<.6)return{position:target,velocity:0};
+  return{position,velocity};
+ }
+ function scheduleCrossWake(){
+  clearTimeout(crossWakeTimer);
+  if(canMove()&&!droneDisabled()&&panel.hidden&&!flightFrozen()&&!flightLayer.classList.contains('is-docked'))crossWakeTimer=setTimeout(queueFlight,Math.max(5000,flightLimits.crossInterval-(performance.now()-lastCrossAt)));
  }
  function fly(time){
   flightFrame=0;
-  if(!canMove()||droneHidden||!panel.hidden||launcher.matches(':hover, :focus-visible')){stopFlight();return;}
-  const dt=Math.min(.04,Math.max(0,(time-(lastFlightTime||time))/1000));lastFlightTime=time;
-  let destinationX=flightSide==='left'?12:document.documentElement.clientWidth-flightLayer.offsetWidth-12;
-  let destinationY=targetY;
+  if(!canMove()||droneDisabled()||!panel.hidden||flightFrozen()||flightLayer.classList.contains('is-docked')){stopFlight();return;}
+  const dt=clamp((time-(lastFlightTime||time))/1000,0,.032);lastFlightTime=time;
+  const bounds=flightBounds;
+  let destinationX=flightSide==='left'?bounds.left:bounds.right,destinationY=targetY;
   if(crossing){
+   collectFlightGeometry();
    const lane=crossing.documentY-scrollY;
-   const safeTop=document.querySelector('.site-header').getBoundingClientRect().bottom+20;
-   const safeBottom=innerHeight-flightLayer.offsetHeight-24;
-   destinationY=Math.max(safeTop,Math.min(safeBottom,lane));
-   if(crossing.stage==='lift'&&Math.abs(destinationY-positionY)<2)crossing.stage='cross';
-   if(crossing.stage==='cross')destinationX=crossing.side==='left'?12:document.documentElement.clientWidth-flightLayer.offsetWidth-12;
+   if(performance.now()-lastScrollAt<flightLimits.settle||!laneIsClear(lane,bounds)){cancelCrossing(bounds);destinationX=flightSide==='left'?bounds.left:bounds.right;destinationY=positionY;}
+   else{
+    destinationY=lane;
+    if(crossing.stage==='lift'&&Math.abs(positionY-lane)<.7&&Math.abs(velocityY)<1)crossing.stage='cross';
+    if(crossing.stage==='cross')destinationX=crossing.side==='left'?bounds.left:bounds.right;
+   }
   }
-  const distance=destinationY-positionY;
-  const step=Math.sign(distance)*Math.min(Math.abs(distance)*(1-Math.exp(-1.5*dt)),65*dt);
-  const dx=destinationX-positionX;
-  const stepX=Math.sign(dx)*Math.min(Math.abs(dx)*(1-Math.exp(-1.3*dt)),90*dt);
-  positionY+=step;
-  positionX+=stepX;
-  flightLayer.style.top=`${positionY}px`;
-  flightLayer.style.left=`${positionX}px`;
-  flightLayer.classList.toggle('is-left',positionX<document.documentElement.clientWidth/2);
-  flightLayer.style.setProperty('--flight-tilt',`${Math.max(-4,Math.min(4,stepX*.4+step*.3))}deg`);
-  if(crossing?.stage==='cross'&&Math.abs(dx)<1){flightSide=crossing.side;crossing=null;}
-  if(crossing||Math.abs(targetY-positionY)>.3||Math.abs(dx)>.3)flightFrame=requestAnimationFrame(fly);else stopFlight();
+  if(returningToRail){destinationX=flightSide==='left'?bounds.left:bounds.right;destinationY=positionY;velocityY=0;}
+  const nextX=stepFlightAxis(positionX,velocityX,destinationX,dt,flightLimits.maxX,flightLimits.accelX);
+  const nextY=stepFlightAxis(positionY,velocityY,destinationY,dt,flightLimits.maxY,flightLimits.accelY);
+  positionX=nextX.position;velocityX=nextX.velocity;positionY=nextY.position;velocityY=nextY.velocity;
+  paintFlight();
+  if(crossing?.stage==='cross'&&Math.abs(positionX-destinationX)<.3&&Math.abs(velocityX)<.6){flightSide=crossing.side;crossing=null;}
+  if(returningToRail&&Math.abs(positionX-destinationX)<.3&&Math.abs(velocityX)<.6){returningToRail=false;flightLayer.style.removeProperty('visibility');}
+  if(crossing||returningToRail||Math.abs(positionX-destinationX)>.2||Math.abs(positionY-destinationY)>.2||Math.abs(velocityX)>.1||Math.abs(velocityY)>.1)flightFrame=requestAnimationFrame(fly);
+  else{stopFlight(false);scheduleCrossWake();}
  }
  function queueFlight(){if(!flightQueued){flightQueued=true;requestAnimationFrame(updateFlight);}}
- window.addEventListener('scroll',()=>{lastScrollAt=performance.now();clearTimeout(scrollSettled);scrollSettled=setTimeout(queueFlight,1100);queueFlight();},{passive:true});
- window.addEventListener('resize',queueFlight);
- document.addEventListener('toggle',queueFlight,true);
- launcher.addEventListener('pointerenter',stopFlight);
- launcher.addEventListener('focus',stopFlight);
- launcher.addEventListener('pointerleave',queueFlight);
- launcher.addEventListener('blur',queueFlight);
+ function invalidateFlightGeometry(){geometryDirty=true;queueFlight();}
+ window.addEventListener('scroll',()=>{lastScrollAt=performance.now();clearTimeout(scrollSettled);scrollSettled=setTimeout(queueFlight,flightLimits.settle+20);if(crossing&&flightBounds)cancelCrossing(flightBounds);queueFlight();},{passive:true});
+ window.addEventListener('resize',invalidateFlightGeometry);
+ document.addEventListener('toggle',invalidateFlightGeometry,true);
+ document.querySelector('main')?.addEventListener('load',invalidateFlightGeometry,true);
+ if(typeof ResizeObserver==='function'){const observer=new ResizeObserver(invalidateFlightGeometry);const main=document.querySelector('main');if(main)observer.observe(main);}
+ document.fonts?.ready.then(invalidateFlightGeometry);
+ launcher.addEventListener('pointerenter',stopFlight);launcher.addEventListener('focus',stopFlight);
+ launcher.addEventListener('pointerleave',queueFlight);launcher.addEventListener('blur',queueFlight);
  window.addEventListener('portfolio-motion-change',()=>{stopFlight();queueFlight();});
  motion.addEventListener('change',()=>{stopFlight();queueFlight();});
- document.addEventListener('visibilitychange',()=>{stopFlight();if(!document.hidden)queueFlight();});
- root.hidden=false;
- updateFlight();
+ document.addEventListener('visibilitychange',()=>{stopFlight();clearTimeout(scrollSettled);if(!document.hidden)queueFlight();});
+ if(typeof MutationObserver==='function')new MutationObserver(()=>{if(droneDisabled())stopFlight();queueFlight();}).observe(document.documentElement,{attributes:true,attributeFilter:['class','data-text-size']});
+ root.hidden=false;updateFlight();
 })();

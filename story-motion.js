@@ -18,11 +18,6 @@
  const updates=[document.getElementById('change-content'),document.getElementById('workflow-steps')].filter(Boolean);
  const observer=new MutationObserver(records=>{for(const el of updates){if(records.some(record=>el.contains(record.target)))play(el,[{opacity:.45,transform:'translateY(6px)'},{opacity:1,transform:'translateY(0)'}],{duration:320,easing:'ease-out'});}});
  updates.forEach(el=>observer.observe(el,{subtree:true,childList:true,characterData:true}));
- const welcome=document.querySelector('.welcome-guide .welcome-sprite');
- const about=document.getElementById('character-react');
- function lean(el,side){play(el,[{transform:'rotate(0deg)'},{transform:`rotate(${side*3}deg)`,offset:.45},{transform:'rotate(0deg)'}],{duration:750,easing:'ease-in-out'});}
- document.querySelectorAll('.welcome-guide a,.hero-copy .actions a').forEach((button,index)=>{button.addEventListener('pointerenter',()=>lean(welcome,index%2?1:-1));button.addEventListener('focus',()=>lean(welcome,index%2?1:-1));});
-
  function halt(){running.forEach(animation=>animation.cancel());running.clear();timers.forEach(clearTimeout);timers.clear();if(result)result.querySelector('.result-face').style.backgroundPosition='100% 100%';}
  window.addEventListener('portfolio-motion-change',()=>{if(!allowed())halt();});reduce.addEventListener('change',()=>{if(!allowed())halt();});document.addEventListener('visibilitychange',()=>{if(document.hidden)halt();});
 })();

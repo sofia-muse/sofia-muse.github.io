@@ -1,0 +1,13 @@
+/* Native SM identity and a restrained, static accent on the home-page name. */
+@layer responsive {
+ .reading-progress{display:none!important}
+ .site-header .wordmark,.footer-identity .wordmark{font-family:var(--sans);font-weight:750;font-size:1.55rem;letter-spacing:-.07em;line-height:1.05;color:var(--ink)}
+ .hero h1.hero-name{color:var(--ink)}
+ @supports ((background-clip:text) or (-webkit-background-clip:text)) {
+  html:not(.a11y-contrast) .hero h1.hero-name{background-image:linear-gradient(105deg,#e5fcff 4%,#88e4e4 53%,#c8b8ef 98%);background-clip:text;-webkit-background-clip:text;color:transparent;-webkit-text-fill-color:transparent}
+  html[data-theme=day]:not(.a11y-contrast) .hero h1.hero-name{background-image:linear-gradient(105deg,#0e4d59 4%,#1d6970 53%,#604268 98%)}
+ }
+ .a11y-contrast .hero h1.hero-name{background:none!important;color:var(--ink)!important;-webkit-text-fill-color:currentColor}
+ @media(forced-colors:active){.hero h1.hero-name{background:none!important;color:CanvasText!important;-webkit-text-fill-color:CanvasText!important}}
+ @media print{.hero h1.hero-name{background:none!important;color:#000!important;-webkit-text-fill-color:#000!important}}
+}

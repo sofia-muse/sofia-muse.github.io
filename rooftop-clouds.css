@@ -1,0 +1,18 @@
+@layer responsive {
+ /* Foreground wisps wrap the facade, below the face and raised hand. */
+ .rooftop-clouds{--cloud-top:#aec6d6;--cloud-shade:#586c8c;position:absolute;inset:0;z-index:4;pointer-events:none;mask-image:linear-gradient(#000 0 calc(100% - 48px),transparent)}
+ .rooftop-cloud{position:absolute;left:43%;top:calc(var(--seat) + 54px);width:clamp(260px,30vw,430px);height:155px;opacity:.56;background:linear-gradient(170deg,var(--cloud-top),var(--cloud-shade));mask:url('/assets/scenes/roof-cloud-mask.svg') center/100% 100% no-repeat;animation:rooftop-cloud-drift 80s ease-in-out infinite alternate;animation-play-state:paused;will-change:transform}
+ .rooftop-cloud::after{content:"";position:absolute;inset:0;background:url('/assets/scenes/roof-grain.svg');mix-blend-mode:soft-light;opacity:.45}
+ .rooftop-cloud:nth-child(2){left:86%;top:calc(var(--seat) + 115px);width:350px;height:180px;opacity:.48;animation-duration:110s;animation-delay:-42s;animation-direction:alternate-reverse}
+ .rooftop-cloud:nth-child(3){left:48%;top:auto;bottom:-65px;width:75%;height:160px;opacity:.55;animation-duration:95s;animation-delay:-29s}
+ .rooftop-clouds.is-running .rooftop-cloud{animation-play-state:running}
+ .motion-paused .rooftop-clouds .rooftop-cloud{animation-play-state:paused}
+ html[data-theme=day] .rooftop-clouds{--cloud-top:#fffefa;--cloud-shade:#c5d5db}
+ html[dir=rtl] .rooftop-clouds{transform:scaleX(-1)}
+ @keyframes rooftop-cloud-drift{from{transform:translate3d(-24px,3px,0)}to{transform:translate3d(35px,-5px,0)}}
+ @media(max-width:760px){.rooftop-cloud{left:-33%;top:calc(var(--seat) + 25px);width:65%;height:125px}.rooftop-cloud:nth-child(2){left:75%;top:calc(var(--seat) + 70px);width:65%;height:140px}.rooftop-cloud:nth-child(3){left:-20%;top:auto;bottom:-65px;width:145%;height:130px}}
+ .a11y-contrast .rooftop-clouds{display:none}
+ @media(prefers-reduced-motion:reduce){.rooftop-clouds .rooftop-cloud{animation:none}}
+ @media(forced-colors:active){.rooftop-clouds{display:none}}
+ @media print{.rooftop-clouds{display:none}}
+}

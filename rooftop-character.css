@@ -1,0 +1,40 @@
+/* Approved cartoon silhouette and fixed-camera corner rooftop. */
+@layer responsive {
+ .hero .hero-grid{min-height:560px;align-items:start}
+ .hero .hero-copy{position:relative;z-index:4}
+ .rooftop-scene{--actor-top:76px;--actor-height:430px;--seat:calc(var(--actor-top) + var(--actor-height) * .53);--roof-face:#29434f;--roof-bottom:#172d39;--roof-cap:#91a2a6;--roof-side:#10222d;position:absolute;inset:0;pointer-events:none;overflow:hidden;direction:ltr}
+ html[data-theme=day] .rooftop-scene{--roof-face:#acbfc0;--roof-bottom:#789197;--roof-cap:#e0e7e0;--roof-side:#5f7b85}
+ .rooftop-actor{position:absolute;right:5%;top:var(--actor-top);height:var(--actor-height);aspect-ratio:2/3;z-index:3;pointer-events:auto}
+ .rooftop-actor :is(img,canvas){position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;pointer-events:none}
+ .rooftop-actor .rooftop-canvas{display:none}
+ .rooftop-actor.rig-ready .rooftop-still{visibility:hidden}
+ .rooftop-actor.rig-ready .rooftop-canvas{display:block}
+ .rooftop-ledge{position:absolute;z-index:2;left:58%;right:11%;top:var(--seat);bottom:0;background:repeating-linear-gradient(90deg,transparent 0 50px,#a5c4cc25 51px 53px),linear-gradient(110deg,var(--roof-face),var(--roof-bottom));border-top:12px solid var(--roof-cap);box-shadow:inset 0 5px 7px #0002}
+ .rooftop-side{position:absolute;z-index:1;left:89%;right:0;top:var(--seat);bottom:0;background:var(--roof-side);clip-path:polygon(0 0,100% 24px,100% 100%,0 100%)}
+ .rooftop-controls{position:relative;z-index:4;align-self:end;justify-self:center;text-align:center;padding-bottom:20px}
+ .rooftop-controls .character-routes{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;align-items:center}
+ /* Panel depth, a bevelled cap and a weathered surface. */
+ .rooftop-scene{isolation:isolate;z-index:1}
+ .rooftop-ledge{background:repeating-linear-gradient(0deg,transparent 0 109px,#071b2918 110px,#c1d9df10 112px,transparent 114px),repeating-linear-gradient(90deg,transparent 0 49px,#071b2945 50px 52px,#b4d5d72b 53px,transparent 56px),linear-gradient(105deg,#d2e7e11c,transparent 35%,#04142042 100%),linear-gradient(110deg,var(--roof-face),var(--roof-bottom));box-shadow:inset 0 7px 9px #0005,inset 2px 0 2px #e3f5f51c,inset -12px 0 22px #0002;mask-image:linear-gradient(#000 0 calc(100% - 52px),transparent)}
+ .rooftop-ledge::before{content:"";position:absolute;inset:0;background:url('/assets/scenes/roof-grain.svg');mix-blend-mode:soft-light;opacity:.42}
+ .rooftop-ledge::after{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:#efffff40;box-shadow:0 8px 17px 3px #04121f44}
+ .rooftop-side{background:linear-gradient(105deg,#0003,transparent 30%,#0004),var(--roof-side);mask-image:linear-gradient(#000 0 calc(100% - 52px),transparent)}
+ html[dir=rtl] .rooftop-actor{right:auto;left:5%}
+ html[dir=rtl] .rooftop-ledge{left:11%;right:58%}
+ html[dir=rtl] .rooftop-side{left:0;right:89%;clip-path:polygon(0 24px,100% 0,100% 100%,0 100%)}
+ @media(min-width:761px) and (max-width:1050px){.rooftop-scene{--actor-height:370px;--actor-top:120px}.rooftop-actor{right:1%}html[dir=rtl] .rooftop-actor{left:1%}.rooftop-ledge{left:58%;right:9%}.rooftop-side{left:91%}html[dir=rtl] .rooftop-ledge{left:9%;right:58%}html[dir=rtl] .rooftop-side{right:91%}}
+ @media(max-width:760px){
+  .hero .hero-grid{display:flex;flex-direction:column;gap:20px;min-height:0}
+  .hero .hero-copy{width:100%}
+  .rooftop-scene{--actor-top:0px;--actor-height:340px;position:relative;inset:auto;width:100%;height:370px;flex:none;order:1}
+  .rooftop-actor{right:7%}
+  .rooftop-ledge{left:10%;right:20%}
+  .rooftop-side{left:80%}
+  .rooftop-controls{order:2;align-self:center;max-width:100%;padding-bottom:0}
+  html[dir=rtl] .rooftop-actor{left:7%}
+  html[dir=rtl] .rooftop-ledge{left:20%;right:10%}
+  html[dir=rtl] .rooftop-side{right:80%}
+ }
+ @media(forced-colors:active){.rooftop-ledge,.rooftop-side{border:1px solid CanvasText;background:Canvas}}
+ @media print{.rooftop-scene,.rooftop-controls{display:none}.hero .hero-grid{min-height:0}}
+}

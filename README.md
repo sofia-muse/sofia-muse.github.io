@@ -155,7 +155,7 @@ The About heading was subsequently changed, with the user's selection, to “How
 The user selected SM as the header/footer identity. Both source editions now use SM and a matching native SVG favicon, preserving full-name accessible labels. The top gradient reading-progress line is removed; `site-common.js` treats it as optional. `brand-refinement.css` adds a static gradient to the home H1 name, with darker day colors and high-contrast/forced-color/print fallbacks. The separate 8082 review also contains native-resolution cropped character layers, cleaner alpha edges, full held facial expression coverage and a coordinated rooftop head tilt/nod. Character changes remain in that review archive. No publication or push is included.
 
 
-## Release candidate — 23 November 2026
+## Release — 23 November 2026
 
 The approved layered characters are now integrated into this repository, superseding the preview-only notes above. Home uses the rooftop rig, Projects the office rig, and About the park/bench rig. Both themes use the native-resolution cropped asset bank `assets/character-rig/hq-20261122-v2/`. No unused preview bank, reference photographs or QA harness is included. Scene controllers load only on their owning routes; case pages do not load character rigs.
 

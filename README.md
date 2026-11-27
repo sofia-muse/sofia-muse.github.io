@@ -174,3 +174,10 @@ git diff --check
 Release validation: all 44 routes loaded directly without JavaScript errors; 128 primary-page combinations covered four languages, day/night and widths 320/390/768/1440; 32 further checks covered 150% text at 320/1440, including RTL. Gallery Tab/Shift+Tab/Escape and focus return, contact draft encoding/recipient/validation/copy fallback, opt-in preference storage, theme transfer, animation replay/pause/lifecycle and drone movement tests passed. Browser evidence and screenshots are retained outside the public repository in `../../outputs/release-2026-11-23/`. This is functional verification, not an accessibility certification or legal review; legal pages remain marked as drafts.
 
 Publishing uses the existing GitHub Pages configuration: `main`, repository root, `.nojekyll`, https://sofia-muse.github.io/. Push normally after preserving upstream commits; do not force-push. Check the Pages build and public pages after pushing. Build the local backup with `python ../package-current-portfolio.py`.
+
+
+## Personal logo A — 27 November 2026
+
+The selected angular glasses and integrated curl replace SM in the shared header, footer and favicon on all 44 pages. The approved concept is redrawn as native SVG: `assets/brand/sofia-symbol.svg`, with a heavier small-size master in `assets/brand/favicon.svg`. Header/footer SVGs use `currentColor`; palette, forced-color and print rules are in `brand-refinement.css`. The mark stays unmirrored in RTL. Header links keep localized full-name accessible labels, while the decorative SVGs are hidden from assistive technology. The visible name accompanies the mark on wide screens; mobile uses the compact mark, with the full accessible name retained.
+
+Checked the shared header in all four languages, both themes and widths 320/390/768/1440 (32 combinations): no horizontal overflow or header-control overlap. Also checked 150% text and high contrast, SVG structure, all 44 generated page links/metadata, and browser errors. Screenshots and check records are outside the repository in `../../outputs/logo-release-2026-11-27/`.

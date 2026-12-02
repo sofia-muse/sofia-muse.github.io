@@ -1,11 +1,13 @@
 /* Project-first reading order; optional artwork stays secondary. */
 @layer responsive {
  .primary-page>.work-section.section{padding-block-start:32px}
- .primary-page:has(.desk-reading-scene) .work-intro{min-height:0;grid-template-columns:1fr;align-items:start;gap:24px;margin-block-end:24px}
+ .primary-page:has(.desk-reading-scene) .work-intro{min-height:450px;grid-template-columns:minmax(0,1fr) 300px;align-items:center;gap:40px;margin-block-end:24px}
+ .work-intro>.desk-reading-figure{display:block;width:300px;justify-self:end;position:relative}
+ .work-intro>.desk-reading-figure::before{content:"";position:absolute;inset:auto 8% -5px;height:26px;border-radius:50%;background:#0008;filter:blur(10px);z-index:-1}
  .work-intro>.section-heading h1{font-size:clamp(1.875rem,3.5vw,2.75rem);line-height:1.2;margin-block-end:12px}
  .work-intro>.section-heading .eyebrow{margin-block-end:10px}
  .work-intro .project-jump-links{gap:8px 24px;margin-block-start:12px}
- .primary-page:has(.desk-reading-scene)::before{height:480px;opacity:.48}
+ .primary-page:has(.desk-reading-scene)::before{height:650px;opacity:.8}
  .project-group-title{font-size:1.125rem;margin-block-end:20px}
  .showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 32px}
  .showcase-card{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;padding-block-start:20px;border-block-start:1px solid var(--line)}
@@ -56,9 +58,9 @@
   .site-header.header-structured.wrap{padding-block:8px;row-gap:4px}
   .site-header.header-structured .header-tools>nav{padding-block-start:4px}
   .primary-page>.work-section.section{padding-block-start:24px}
-  .primary-page:has(.desk-reading-scene) .work-intro{grid-template-columns:1fr;gap:0;margin-block-end:20px}
-  .work-intro>.desk-reading-figure{display:none}
-  .primary-page:has(.desk-reading-scene)::before{height:340px;opacity:.3}
+  .primary-page:has(.desk-reading-scene) .work-intro{min-height:0;grid-template-columns:1fr;gap:20px;margin-block-end:20px}
+  .work-intro>.desk-reading-figure{display:block;width:220px;justify-self:center}
+  .primary-page:has(.desk-reading-scene)::before{height:850px;opacity:.6}
   .showcase-grid{gap:32px}
   .showcase-card{padding-block-start:16px}
   .showcase-copy h3{font-size:1.375rem}
@@ -73,16 +75,10 @@
  /* Align each pair by content rows without fixed text heights. */
  @supports(grid-template-rows:subgrid){
   .showcase-grid{row-gap:16px}
-  .showcase-card{display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:16px}
+  .showcase-card{display:grid;grid-template-columns:minmax(0,1fr);grid-row:span 6;grid-template-rows:subgrid;row-gap:16px}
   .showcase-copy{display:contents}
   .showcase-copy>.project-availability,.showcase-copy>h3,.showcase-copy>.card-summary,.showcase-card>.showcase-screen,.showcase-card>.project-demo-note,.showcase-card>.project-links{margin-block:0}
  }
- .project-office-scene{position:relative;isolation:isolate;height:520px;margin-block-start:64px;overflow:hidden;border:1px solid var(--line);border-radius:12px;background-image:linear-gradient(0deg,rgb(var(--scene-base)/.4),transparent 45%),var(--office-location);background-size:cover;background-position:center}
- .project-office-scene>.desk-reading-figure{position:absolute;width:300px;max-width:70%;inset-inline-end:12%;bottom:24px;margin:0}
- .project-office-scene>.desk-reading-figure::before{content:"";position:absolute;inset:auto 8% -5px;height:26px;border-radius:50%;background:#0008;filter:blur(10px);z-index:-1}
  @media(max-width:900px){.showcase-card{grid-row:auto;grid-template-rows:none}.showcase-copy{display:block}.showcase-copy>h3{margin-block:8px 12px}.showcase-card>.showcase-screen{margin-block-start:20px}}
- @media(max-width:760px){.project-office-scene{height:440px;margin-block-start:40px;background-image:linear-gradient(0deg,rgb(var(--scene-base)/.35),transparent 45%),var(--office-mobile)}.project-office-scene>.desk-reading-figure{width:250px;inset-inline-end:calc(50% - 125px);max-width:none;bottom:20px}}
- @media(forced-colors:active){.project-office-scene{display:none}}
- @media print{.project-office-scene{display:none}}
 
 }

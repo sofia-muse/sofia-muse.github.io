@@ -202,3 +202,7 @@ Validation: all 48 generated pages pass the static site checker; all nine Node s
 ### Projects layout correction
 
 The compact floating office figure has been removed from the introduction. The same rig now occupies a separate 520 px office scene below the project list, with a floor-contact shadow and a 250 px mobile variant. Desktop cards share content rows through CSS subgrid, so headings, screenshots, scope notes and actions align without fixed text heights. Single-column layouts retain natural content height. Verified four languages at 320/768/1440 in day mode and 390 in night mode: no horizontal overflow, no figure in the intro, paired desktop screenshot positions equal. No new artwork or behavior controller was introduced.
+
+### Keep the office figure in the introduction
+
+Per Sofia's correction, the character remains in the original office introduction, enlarged from 112 to 300 px (220 px on mobile). The additional scene below the projects is removed. Shared card rows are retained, with an explicit single-column card grid to prevent legacy internal columns from placing the title beside the status.

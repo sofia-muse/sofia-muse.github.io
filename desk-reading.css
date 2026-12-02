@@ -6,11 +6,7 @@
  .work-intro>.section-heading>p:last-child{max-width:600px}
  .desk-reading-figure{margin:0;min-width:0;display:block}
 
- .desk-reading-scene{position:relative;width:100%;aspect-ratio:2/3;isolation:isolate}
- .desk-reading-scene img,.desk-reading-scene canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
- .desk-reading-scene img[data-desk-image=day]{display:none}
- html[data-theme=day] .desk-reading-scene img[data-desk-image=day]{display:block}
- html[data-theme=day] .desk-reading-scene img[data-desk-image=night]{display:none}
+ /* Structural dimensions and fallback images live in cyber.css. */
  .desk-reading-scene.has-canvas img{visibility:hidden}
  .desk-reading-display{position:absolute;left:67%;top:21%;width:28%;height:17%;transform:skewX(-13deg);pointer-events:none;z-index:3}
  .desk-reading-display i{position:absolute;left:5%;height:5%;background:#b9fff8;box-shadow:0 0 6px #61e9e4bb;opacity:0;border-radius:1px}

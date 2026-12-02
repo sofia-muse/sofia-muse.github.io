@@ -4,7 +4,7 @@
  document.getElementById('year').textContent=new Date().getFullYear();
  const copy=document.querySelector('[data-copy-email]');
  copy?.addEventListener('click',async()=>{const status=document.getElementById('copy-status');try{await navigator.clipboard.writeText('sofia.museichuk@gmail.com');status.textContent=t('Email address copied.');}catch{status.textContent=t('Copy isn’t available here. Select the email address, or click it to open your email app.');}});
- function reveal(){const target=document.getElementById(decodeURIComponent(location.hash.slice(1)));for(let node=target;node;node=node.parentElement)if(node.tagName==='DETAILS')node.open=true;}
+ function reveal(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}const target=document.getElementById(id);for(let node=target;node;node=node.parentElement)if(node.tagName==='DETAILS')node.open=true;}
  reveal();addEventListener('hashchange',reveal);
  document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',()=>{const target=document.getElementById(a.hash.slice(1));for(let node=target;node;node=node.parentElement)if(node.tagName==='DETAILS')node.open=true;}));
  const deferred=document.querySelectorAll('[data-defer-art]');

@@ -22,8 +22,9 @@
   <script src="/preferences.js?v=organized-40"></script>
   <script src="/language-switcher.js" defer></script>
   <script src="/locales.js" defer></script>
-  <script src="/site-common.js?v=identity-20261122" defer></script>
-  <script src="/legacy-anchors.js?v=pages-52" defer></script>
+  <script src="/site-common.js?v=hash-guard-20261202" defer></script>
+  <script src="/legacy-anchors.js?v=hash-guard-20261202" defer></script>
+
 
 
 
@@ -47,6 +48,7 @@
 
 
   <script src="/theme.js?v=organized-40" defer></script>
+  <link rel="stylesheet" href="/visitor-refinement.css?v=projects-first-20261202">
   <link rel="canonical" href="https://sofia-muse.github.io/uk/projects/mikhtav/">
   <meta property="og:url" content="https://sofia-muse.github.io/uk/projects/mikhtav/">
 </head>
@@ -78,7 +80,7 @@
  <section class="case-section"><h2>Завдання</h2><p>Допомогти тим, кому важко читати бюрократичні листи івритом: визначити тип листа, зрозуміти розділи й подальші дії.</p></section>
  <section class="case-section"><h2>Моя роль</h2><p>Особистий full-stack проєкт: інтерфейс на React, багатомовна модель вмісту й багатошаровий .NET API.</p><p class="service-stack" dir="ltr">React · TypeScript · ASP.NET Core 8 · EF Core · SQL Server · xUnit · Vitest</p></section>
  <section class="case-section"><h2>Рішення</h2><p>Обрати лист із підготовленого каталогу, визначити відправника, прочитати пояснення за розділами й відзначати дії на пристрої.</p><p>Інтерфейс підтримує англійську, іврит, російську й українську, включно з RTL. Оригінальні заголовки івритом видно поруч із поясненням.</p><p>Сервісний шар обирає потрібну мову й використовує англійську для відсутніх текстів. Це підготовлений довідник без сканування документів.</p></section>
- <section class="case-section"><h2>Переглянути в дії</h2><figure class="case-screen"><a data-gallery href="/assets/cases/mikhtav-letter-2026-11.jpg" data-caption="Mikhtav: пояснення листа й перелік дій на пристрої, знімок від 7 листопада 2026. Це попередня демонстрація без підтвердження працездатності API зараз."><img src="/assets/cases/mikhtav-letter-2026-11.jpg" alt="Mikhtav: пояснення листа й перелік дій на пристрої, знімок від 7 листопада 2026. Це попередня демонстрація без підтвердження працездатності API зараз." width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>Лист івритом, зрозуміле пояснення й перелік наступних дій.</figcaption></figure></section>
+ <section class="case-section project-reflection"><h2>Одне з рішень у проєкті</h2><p>Я залишила оригінальні назви розділів івритом поруч із поясненнями та додала підстановку іншої мови, якщо перекладу немає. Інтерфейс і модель вмісту мають працювати разом.</p></section><section class="case-section"><h2>Переглянути в дії</h2><figure class="case-screen"><a data-gallery href="/assets/cases/mikhtav-letter-2026-11.jpg" data-caption="Mikhtav: пояснення листа й перелік дій на пристрої, знімок від 7 листопада 2026. Це попередня демонстрація без підтвердження працездатності API зараз."><img src="/assets/cases/mikhtav-letter-2026-11.jpg" alt="Mikhtav: пояснення листа й перелік дій на пристрої, знімок від 7 листопада 2026. Це попередня демонстрація без підтвердження працездатності API зараз." width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>Лист івритом, зрозуміле пояснення й перелік наступних дій.</figcaption></figure></section>
  <section class="case-section"><h2>Підтвердження та обмеження</h2><p>Фронтенд розміщено у Vercel. Під час перевірки 21 листопада 2026 каталог не зміг підключитися до API, тому я не пропоную його тут як робоче онлайн-демо.</p><p>Скриншот показує інтерфейс, що працював раніше. Повний переклад вмісту українською ще не завершено; відсутні тексти можуть відображатися англійською.</p><p>Проєкт містить довідкові пояснення без індивідуальних юридичних, податкових чи імміграційних консультацій.</p></section>
  <a class="project-action" href="https://github.com/sofia-muse/mikhtav" target="_blank" rel="noopener noreferrer">Переглянути репозиторій</a>
 </article>
@@ -87,7 +89,7 @@
     <div class="footer-grid">
       <div class="footer-identity"><a class="wordmark" dir="ltr" href="/uk/" aria-label="Sofia Museichuk, головна"><svg class="brand-symbol" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 52" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 22C3 22 3 7 12 4C21 1 29 8 22 14M14 22H48L55 29L48 46H18L8 27ZM55 29H66M66 29L73 22H109L112 27L102 46H74Z"/></svg></a><p class="footer-name" dir="ltr">Sofia Museichuk</p><p>Full-stack розробниця</p></div>
       <div class="footer-group"><h2>Переглянути</h2><nav aria-label="Навігація внизу сторінки"><a href="/uk/#services">Послуги</a><a href="/uk/projects/#work">Проєкти</a><a href="/uk/about/#about">Про мене</a><a href="/uk/contact/#contact">Контакти</a></nav></div>
-      <div class="footer-group"><h2>Зв’язатися</h2><a href="mailto:sofia.museichuk@gmail.com">Написати</a><a href="https://www.linkedin.com/in/sofia-museichuk/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/sofia-muse" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/Sofia-Museichuk-CV.pdf" download>Завантажити CV</a></div>
+      <div class="footer-group"><h2>Зв’язатися</h2><a href="mailto:sofia.museichuk@gmail.com">Написати</a><a href="https://www.linkedin.com/in/sofia-museichuk/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/sofia-muse" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/uk/cv/">Читати CV онлайн</a></div>
     </div>
     <div class="footer-policies"><a href="/uk/privacy/">Політика конфіденційності</a><a href="/uk/accessibility/">Декларація доступності</a></div><div class="footer-bottom"><p>© <span id="year">2026</span> <bdi dir="ltr">Sofia Museichuk</bdi></p><button type="button" id="cookie-settings" class="cookie-settings" data-cookie-settings aria-haspopup="dialog" aria-controls="cookie-dialog" hidden>Налаштування cookie</button><a class="back-top" href="#main">На початок</a></div>
   </footer>

@@ -22,8 +22,9 @@
   <script src="/preferences.js?v=organized-40"></script>
   <script src="/language-switcher.js" defer></script>
   <script src="/locales.js" defer></script>
-  <script src="/site-common.js?v=identity-20261122" defer></script>
-  <script src="/legacy-anchors.js?v=pages-52" defer></script>
+  <script src="/site-common.js?v=hash-guard-20261202" defer></script>
+  <script src="/legacy-anchors.js?v=hash-guard-20261202" defer></script>
+
 
 
 
@@ -47,6 +48,7 @@
 
 
   <script src="/theme.js?v=organized-40" defer></script>
+  <link rel="stylesheet" href="/visitor-refinement.css?v=projects-first-20261202">
   <link rel="canonical" href="https://sofia-muse.github.io/he/projects/mikhtav/">
   <meta property="og:url" content="https://sofia-muse.github.io/he/projects/mikhtav/">
 </head>
@@ -78,7 +80,7 @@
  <section class="case-section"><h2>המשימה</h2><p>לעזור למי שמתקשים לקרוא מכתבים רשמיים בעברית לזהות את המכתב, להבין את הסעיפים ולדעת מה הצעד הבא.</p></section>
  <section class="case-section"><h2>התפקיד שלי</h2><p>פרויקט <bdi dir="ltr">Full-stack</bdi> אישי: ממשק <bdi dir="ltr">React</bdi>, מודל תוכן רב־לשוני וממשק <bdi dir="ltr">API</bdi> ב־<bdi dir="ltr">.NET</bdi> עם הפרדה לשכבות.</p><p class="service-stack" dir="ltr"><bdi dir="ltr">React · TypeScript · ASP.NET Core 8 · EF Core · SQL Server · xUnit · Vitest</bdi></p></section>
  <section class="case-section"><h2>הפתרון</h2><p>בוחרים מכתב מהקטלוג, מזהים את הרשות השולחת, קוראים הסבר לכל סעיף ומסמנים צעדים ברשימה שנשמרת במכשיר.</p><p>הממשק תומך באנגלית, עברית, רוסית ואוקראינית, כולל תצוגה מימין לשמאל. כותרות הסעיפים בעברית נשארות לצד ההסבר.</p><p>שכבת השירות בוחרת את השפה ומחזירה אנגלית כשחסר תוכן מתורגם. זהו מדריך עם תוכן ערוך; הוא אינו סורק מסמכים.</p></section>
- <section class="case-section"><h2>הדגמה</h2><figure class="case-screen"><a data-gallery href="/assets/cases/mikhtav-letter-2026-11.jpg" data-caption="Mikhtav: הסבר למכתב ורשימת צעדים מקומית, צילום מ־7 בנובמבר 2026. זו הדגמה קודמת, ולא אישור לכך שה־API פועל כעת."><img src="/assets/cases/mikhtav-letter-2026-11.jpg" alt="Mikhtav: הסבר למכתב ורשימת צעדים מקומית, צילום מ־7 בנובמבר 2026. זו הדגמה קודמת, ולא אישור לכך שה־API פועל כעת." width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>מכתב בעברית, הסבר בשפה פשוטה ורשימת צעדים להמשך.</figcaption></figure></section>
+ <section class="case-section project-reflection"><h2>אחת ההחלטות בפרויקט</h2><p>השארתי את שמות הסעיפים המקוריים בעברית לצד ההסברים והוספתי שימוש בשפה חלופית כשחסר תרגום. הממשק ומודל התוכן צריכים לעבוד יחד.</p></section><section class="case-section"><h2>הדגמה</h2><figure class="case-screen"><a data-gallery href="/assets/cases/mikhtav-letter-2026-11.jpg" data-caption="Mikhtav: הסבר למכתב ורשימת צעדים מקומית, צילום מ־7 בנובמבר 2026. זו הדגמה קודמת, ולא אישור לכך שה־API פועל כעת."><img src="/assets/cases/mikhtav-letter-2026-11.jpg" alt="Mikhtav: הסבר למכתב ורשימת צעדים מקומית, צילום מ־7 בנובמבר 2026. זו הדגמה קודמת, ולא אישור לכך שה־API פועל כעת." width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>מכתב בעברית, הסבר בשפה פשוטה ורשימת צעדים להמשך.</figcaption></figure></section>
  <section class="case-section"><h2>מה נבדק ומה עדיין לא</h2><p>הממשק פורסם ב־<bdi dir="ltr">Vercel.</bdi> בבדיקה ב־21 בנובמבר 2026 הקטלוג לא הצליח להתחבר ל־<bdi dir="ltr">API</bdi>, ולכן הוא אינו מוצג כאן כהדגמה פעילה.</p><p>הצילום מציג את הממשק כפי שפעל בבדיקה קודמת. תרגום התוכן לאוקראינית עדיין אינו מלא; טקסטים חסרים עשויים להופיע באנגלית.</p><p>הפרויקט מספק הסברים כלליים ואינו נותן ייעוץ משפטי, ייעוץ מס או ייעוץ הגירה אישי.</p></section>
  <a class="project-action" href="https://github.com/sofia-muse/mikhtav" target="_blank" rel="noopener noreferrer">לקוד ב־<bdi dir="ltr">GitHub</bdi></a>
 </article>
@@ -87,7 +89,7 @@
     <div class="footer-grid">
       <div class="footer-identity"><a class="wordmark" dir="ltr" href="/he/" aria-label="סופיה מוסייצ׳וק, דף הבית"><svg class="brand-symbol" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 52" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 22C3 22 3 7 12 4C21 1 29 8 22 14M14 22H48L55 29L48 46H18L8 27ZM55 29H66M66 29L73 22H109L112 27L102 46H74Z"/></svg></a><p class="footer-name" dir="ltr"><bdi dir="ltr">Sofia Museichuk</bdi></p><p>מפתחת <bdi dir="ltr">Full-stack</bdi></p></div>
       <div class="footer-group"><h2>ניווט</h2><nav aria-label="ניווט בתחתית האתר"><a href="/he/#services">שירותים</a><a href="/he/projects/#work">פרויקטים</a><a href="/he/about/#about">עליי</a><a href="/he/contact/#contact">יצירת קשר</a></nav></div>
-      <div class="footer-group"><h2>קישורים</h2><a href="mailto:sofia.museichuk@gmail.com">שליחת מייל</a><a href="https://www.linkedin.com/in/sofia-museichuk/" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">LinkedIn</bdi></a><a href="https://github.com/sofia-muse" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">GitHub</bdi></a><a href="/Sofia-Museichuk-CV.pdf" download>הורדת קורות חיים</a></div>
+      <div class="footer-group"><h2>קישורים</h2><a href="mailto:sofia.museichuk@gmail.com">שליחת מייל</a><a href="https://www.linkedin.com/in/sofia-museichuk/" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">LinkedIn</bdi></a><a href="https://github.com/sofia-muse" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">GitHub</bdi></a><a href="/he/cv/">לקרוא קורות חיים באתר</a></div>
     </div>
     <div class="footer-policies"><a href="/he/privacy/">מדיניות פרטיות</a><a href="/he/accessibility/">הצהרת נגישות</a></div><div class="footer-bottom"><p>© <span id="year">2026</span> <bdi dir="ltr"><bdi dir="ltr">Sofia Museichuk</bdi></bdi></p><button type="button" id="cookie-settings" class="cookie-settings" data-cookie-settings aria-haspopup="dialog" aria-controls="cookie-dialog" hidden>הגדרות <bdi dir="ltr">Cookie</bdi></button><a class="back-top" href="#main">חזרה לראש העמוד</a></div>
   </footer>

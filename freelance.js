@@ -30,4 +30,34 @@
   try{await navigator.clipboard.writeText(body);status.textContent=t('Brief copied. Paste it into an email to Sofia.');}
   catch{status.textContent=t('Copy is unavailable. Select the draft text below and copy it manually.');}
  });
+ // Never submit named fields through the browser's default GET fallback.
+ // Controls remain disabled, and the form hidden, until all handlers exist.
+ const languageLinks=[...document.querySelectorAll('[data-language]')];
+ function keepService(link){
+  const destination=new URL(link.href);
+  destination.searchParams.set('service',service.value);
+  link.href=destination.href;
+ }
+ function confirmLanguage(){
+  return !(brief.value.trim()||timing.value.trim()) || window.confirm(t('Changing language will clear your draft. Continue?'));
+ }
+ languageLinks.forEach(link=>link.addEventListener('click',event=>{
+  if(event.ctrlKey||event.metaKey||event.shiftKey||event.altKey){keepService(link);return;}
+  if(link.dataset.language===document.documentElement.lang){event.preventDefault();event.stopImmediatePropagation();return;}
+  if(!confirmLanguage()){event.preventDefault();event.stopImmediatePropagation();return;}
+  keepService(link);
+ },true));
+ const languageSelect=document.getElementById('language-select');
+ languageSelect?.addEventListener('change',event=>{
+  if(!confirmLanguage()){
+   languageSelect.value=document.documentElement.lang;
+   event.preventDefault();event.stopImmediatePropagation();return;
+  }
+  languageLinks.forEach(keepService);
+ },true);
+ const controls=document.getElementById('enquiry-controls');
+ if(controls)controls.disabled=false;
+ form.hidden=false;
+ const fallback=document.getElementById('enquiry-fallback');
+ if(fallback)fallback.hidden=true;
 })();

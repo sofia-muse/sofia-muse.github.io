@@ -22,8 +22,9 @@
   <script src="/preferences.js?v=organized-40"></script>
   <script src="/language-switcher.js" defer></script>
   <script src="/locales.js" defer></script>
-  <script src="/site-common.js?v=identity-20261122" defer></script>
-  <script src="/legacy-anchors.js?v=pages-52" defer></script>
+  <script src="/site-common.js?v=hash-guard-20261202" defer></script>
+  <script src="/legacy-anchors.js?v=hash-guard-20261202" defer></script>
+
 
 
 
@@ -47,6 +48,7 @@
 
 
   <script src="/theme.js?v=organized-40" defer></script>
+  <link rel="stylesheet" href="/visitor-refinement.css?v=projects-first-20261202">
   <link rel="canonical" href="https://sofia-muse.github.io/projects/mikhtav/">
   <meta property="og:url" content="https://sofia-muse.github.io/projects/mikhtav/">
 </head>
@@ -78,7 +80,7 @@
  <section class="case-section"><h2>The task</h2><p>Help people who struggle with Hebrew bureaucratic mail identify a letter, understand its sections and see what to do next.</p></section>
  <section class="case-section"><h2>My role</h2><p>A personal full-stack project: the React interface, multilingual content model and layered .NET API.</p><p class="service-stack" dir="ltr">React · TypeScript · ASP.NET Core 8 · EF Core · SQL Server · xUnit · Vitest</p></section>
  <section class="case-section"><h2>The solution</h2><p>Browse a curated letter catalog, identify the issuing authority, read a section-by-section explanation and track an action checklist on the device.</p><p>The interface supports English, Hebrew, Russian and Ukrainian, including RTL. Original Hebrew section labels stay visible alongside the explanation.</p><p>The service layer selects the requested language and falls back to English for missing content. It is a curated guide, not a document scanner.</p></section>
- <section class="case-section"><h2>See it in action</h2><figure class="case-screen"><a data-gallery href="/assets/cases/mikhtav-letter-2026-11.jpg" data-caption="Mikhtav: a letter explanation and local action checklist, captured 7 November 2026. This is an earlier demonstration, not a currently working hosted API."><img src="/assets/cases/mikhtav-letter-2026-11.jpg" alt="Mikhtav: a letter explanation and local action checklist, captured 7 November 2026. This is an earlier demonstration, not a currently working hosted API." width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>A Hebrew letter, a plain-language explanation and a checklist of next steps.</figcaption></figure></section>
+ <section class="case-section project-reflection"><h2>A decision in this project</h2><p>I kept the original Hebrew section labels beside the explanations and added a fallback for missing translations. The interface and content model need to work together.</p></section><section class="case-section"><h2>See it in action</h2><figure class="case-screen"><a data-gallery href="/assets/cases/mikhtav-letter-2026-11.jpg" data-caption="Mikhtav: a letter explanation and local action checklist, captured 7 November 2026. This is an earlier demonstration, not a currently working hosted API."><img src="/assets/cases/mikhtav-letter-2026-11.jpg" alt="Mikhtav: a letter explanation and local action checklist, captured 7 November 2026. This is an earlier demonstration, not a currently working hosted API." width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>A Hebrew letter, a plain-language explanation and a checklist of next steps.</figcaption></figure></section>
  <section class="case-section"><h2>Evidence &amp; limitations</h2><p>The frontend is deployed on Vercel. On 21 November 2026 the public catalog could not reach its API, so this portfolio does not offer it as a working live demo.</p><p>The screenshot records the earlier working interface. Full Ukrainian content is still incomplete; missing translations can fall back to English.</p><p>This project provides educational explanations, not personalized legal, tax or immigration advice.</p></section>
  <a class="project-action" href="https://github.com/sofia-muse/mikhtav" target="_blank" rel="noopener noreferrer">View repository</a>
 </article>
@@ -87,7 +89,7 @@
     <div class="footer-grid">
       <div class="footer-identity"><a class="wordmark" dir="ltr" href="/" aria-label="Sofia Museichuk, home"><svg class="brand-symbol" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 52" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 22C3 22 3 7 12 4C21 1 29 8 22 14M14 22H48L55 29L48 46H18L8 27ZM55 29H66M66 29L73 22H109L112 27L102 46H74Z"/></svg></a><p class="footer-name" dir="ltr">Sofia Museichuk</p><p>Full Stack Developer</p></div>
       <div class="footer-group"><h2>Explore</h2><nav aria-label="Footer navigation"><a href="/#services">Services</a><a href="/projects/#work">Projects</a><a href="/about/#about">About</a><a href="/contact/#contact">Contact</a></nav></div>
-      <div class="footer-group"><h2>Connect</h2><a href="mailto:sofia.museichuk@gmail.com">Email</a><a href="https://www.linkedin.com/in/sofia-museichuk/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/sofia-muse" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/Sofia-Museichuk-CV.pdf" download>Download CV</a></div>
+      <div class="footer-group"><h2>Connect</h2><a href="mailto:sofia.museichuk@gmail.com">Email</a><a href="https://www.linkedin.com/in/sofia-museichuk/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/sofia-muse" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/cv/">Read CV online</a></div>
     </div>
     <div class="footer-policies"><a href="/privacy/">Privacy policy</a><a href="/accessibility/">Accessibility statement</a></div><div class="footer-bottom"><p>© <span id="year">2026</span> <bdi dir="ltr">Sofia Museichuk</bdi></p><button type="button" id="cookie-settings" class="cookie-settings" data-cookie-settings aria-haspopup="dialog" aria-controls="cookie-dialog" hidden>Cookie settings</button><a class="back-top" href="#main">Back to top</a></div>
   </footer>

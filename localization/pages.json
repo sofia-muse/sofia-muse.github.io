@@ -61,7 +61,8 @@
     "title": "Cartograph · Sofia Museichuk",
     "description": "A developer tool for exploring C#, SQL and Umbraco dependencies before making a change.",
     "features": [
-      "gallery"
+      "gallery",
+      "walkthrough"
     ]
   },
   {
@@ -70,7 +71,8 @@
     "title": "Life RPG · Sofia Museichuk",
     "description": "Full-stack habit RPG with offline-first state, server-validated progression and a live browser demo.",
     "features": [
-      "gallery"
+      "gallery",
+      "walkthrough"
     ]
   },
   {
@@ -94,6 +96,13 @@
     "template": "pages/accessibility.en.html",
     "title": "Accessibility statement · Sofia Museichuk",
     "description": "Draft accessibility statement describing implemented features and review limitations.",
+    "features": []
+  },
+  {
+    "route": "/cv/",
+    "template": "pages/cv.en.html",
+    "title": "CV · Sofia Museichuk",
+    "description": "Professional experience, skills and education of Sofia Museichuk, full-stack .NET developer.",
     "features": []
   }
 ]

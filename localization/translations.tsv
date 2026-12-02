@@ -820,3 +820,84 @@ CoverDesk & Insurance API · Sofia Museichuk|CoverDesk и страховой API
 Full-stack apps, developer tools and commercial .NET delivery.|Full-stack приложения, инструменты разработчика и коммерческая разработка на .NET.|אפליקציות Full-stack, כלי פיתוח וניסיון מסחרי ב־.NET.
 How I work|Как я работаю|איך אני עובדת
 and what matters to me.|и что мне важно.|ומה חשוב לי.
+
+Explore a working demo, or see how I approached a real engineering problem.|Попробуйте рабочее демо или посмотрите, как я решала инженерную задачу.|אפשר לנסות הדגמה פעילה או לראות איך ניגשתי לאתגר הנדסי.
+Daily habits become quests and visible progress. I build the game interface, progression rules and .NET backend.|Повседневные привычки становятся заданиями и наглядным прогрессом. Я разрабатываю игровой интерфейс, правила развития персонажа и бэкенд на .NET.|הרגלים יומיומיים הופכים למשימות ולהתקדמות שאפשר לראות. אני מפתחת את ממשק המשחק, את כללי ההתקדמות ואת הבקאנד ב-.NET.
+Device-local progress|Прогресс сохраняется на устройстве|ההתקדמות נשמרת במכשיר
+Customer and policy workflows with predictable writes. I implemented the .NET backend, business rules and API tests.|Работа с клиентами и полисами с предсказуемым сохранением данных. Я разработала бэкенд на .NET, бизнес-правила и тесты API.|תהליכי עבודה עם לקוחות ופוליסות ושמירת נתונים עם תוצאות צפויות. פיתחתי את הבקאנד ב-.NET, את הכללים העסקיים ואת בדיקות ה-API.
+Fictional data · Browser simulation|Вымышленные данные · Браузерная симуляция|נתונים לדוגמה · סימולציה בדפדפן
+Find where a SQL procedure is used before changing it. My developer tool connects indexing, dependency search and a web interface.|Найти, где используется SQL-процедура, перед её изменением. Мой инструмент разработчика объединяет индексацию, поиск зависимостей и веб-интерфейс.|למצוא היכן נעשה שימוש בפרוצדורת SQL לפני שמשנים אותה. כלי הפיתוח שלי משלב אינדוקס, חיפוש תלויות בין רכיבים וממשק ווב.
+Local developer tool · Sample project|Локальный инструмент разработчика · Демонстрационный проект|כלי פיתוח מקומי · פרויקט לדוגמה
+Understand a Hebrew official letter and identify the next actions. My full-stack prototype combines multilingual explanations, checklists and a .NET API.|Разобраться в официальном письме на иврите и определить следующие шаги. Мой full-stack прототип объединяет многоязычные объяснения, списки действий и API на .NET.|להבין מכתב רשמי בעברית ולזהות מה צריך לעשות. אבטיפוס ה-full-stack שלי משלב הסברים בכמה שפות, רשימות פעולות ו-API ב-.NET.
+Prototype · Earlier demonstration|Прототип · Более ранняя демонстрация|אבטיפוס · הדגמה קודמת
+Follow the SQL trace|Проследить вызов SQL-процедуры|לעקוב אחר הקריאה לפרוצדורת SQL
+Explore the project|Подробнее о проекте|להכיר את הפרויקט
+I independently updated legacy SQL, backend logic, automation and the interface.|Я самостоятельно обновила старый SQL, серверную логику, автоматизацию и интерфейс.|עדכנתי באופן עצמאי קוד SQL ותיק, לוגיקה בצד השרת, אוטומציה וממשק משתמש.
+A decision in this project|Одно из решений в проекте|אחת ההחלטות בפרויקט
+I connect C#, SQL and CMS references in one searchable graph. That makes a change easier to investigate across layers, rather than treating each file in isolation.|Я связываю ссылки между C#, SQL и CMS в одном графе с поиском. Это помогает исследовать изменение сразу на нескольких уровнях, а не рассматривать каждый файл отдельно.|אני מחברת הפניות בין C#, SQL ו-CMS לגרף אחד שאפשר לחפש בו. כך אפשר לבדוק שינוי על פני כמה שכבות, במקום לבחון כל קובץ בנפרד.
+I made retry behavior explicit: the same operation returns its original result, while a changed request receives a conflict. The browser example below makes that rule visible.|Я явно определила поведение повторных запросов: та же операция возвращает исходный результат, а запрос с изменёнными данными получает ответ о конфликте. Пример ниже показывает это правило в браузере.|הגדרתי במפורש מה קורה בבקשות חוזרות: אותה פעולה מחזירה את התוצאה המקורית, ובקשה עם נתונים שהשתנו מקבלת תשובת קונפליקט. הדוגמה למטה ממחישה את הכלל בדפדפן.
+My focus in this project|На чём я сосредоточилась|במה התמקדתי בפרויקט
+I worked across stored procedures, server-side logic, background tasks and the interface. A clearer screen still depends on the work behind it.|Я работала с хранимыми процедурами, серверной логикой, фоновыми задачами и интерфейсом. Удобство экрана зависит и от того, как устроена работа за ним.|עבדתי על פרוצדורות שמורות, לוגיקה בצד השרת, משימות רקע וממשק המשתמש. מסך ברור תלוי גם במה שקורה מאחוריו.
+I kept the original Hebrew section labels beside the explanations and added a fallback for missing translations. The interface and content model need to work together.|Я оставила исходные названия разделов на иврите рядом с объяснениями и добавила подстановку другого языка, если перевод отсутствует. Интерфейс и модель содержимого должны работать вместе.|השארתי את שמות הסעיפים המקוריים בעברית לצד ההסברים והוספתי שימוש בשפה חלופית כשחסר תרגום. הממשק ומודל התוכן צריכים לעבוד יחד.
+A useful first message|Что написать в первом сообщении|מה כדאי לכתוב בפנייה הראשונה
+What happens now?|Что происходит сейчас?|מה קורה עכשיו?
+What should happen instead?|Что должно происходить вместо этого?|מה צריך לקרות במקום זה?
+A public link or the technology, if you know it.|Публичная ссылка или название технологии, если знаете.|קישור ציבורי או שם הטכנולוגיה, אם ידוע לכם.
+For example|Например|למשל
+An Umbraco form is not sending emails. I need it working again.|Форма на Umbraco не отправляет письма. Нужно восстановить отправку.|טופס ב-Umbraco לא שולח הודעות אימייל. צריך להחזיר אותו לפעולה.
+You can email me directly. The draft builder appears when JavaScript is available.|Можно написать мне напрямую. Форма подготовки письма появляется, когда доступен JavaScript.|אפשר לשלוח לי אימייל ישירות. הטופס להכנת טיוטה מופיע כאשר JavaScript זמין.
+Describe the problem and the result you need.|Опишите проблему и нужный результат.|תארו את הבעיה ואת התוצאה הרצויה.
+Changing language will clear your draft. Continue?|При смене языка черновик будет удалён. Продолжить?|החלפת השפה תמחק את הטיוטה. להמשיך?
+
+Four real screens, about 20 seconds. Start playback or move at your own pace.|Четыре реальных экрана, около 20 секунд. Запустите показ или переходите между шагами в своём темпе.|ארבעה מסכים אמיתיים, כ-20 שניות. אפשר להפעיל את ההצגה או לעבור בין השלבים בקצב שלכם.
+Captured from a working demo with sample data. This walkthrough is not a live connection to the app.|Снимки рабочего демо с демонстрационными данными. Этот разбор не подключается к приложению в реальном времени.|המסכים צולמו בהדגמה פעילה עם נתונים לדוגמה. ההצגה אינה חיבור חי לאפליקציה.
+Previous step|Предыдущий шаг|השלב הקודם
+Next step|Следующий шаг|השלב הבא
+Play 20-second walkthrough|Запустить разбор на 20 секунд|להפעיל הצגה של 20 שניות
+Pause walkthrough|Приостановить показ|להשהות את ההצגה
+Watch the walkthrough|Посмотреть пошаговый разбор|לצפות בשלבים
+A habit becomes progress|Как привычка становится прогрессом|איך הרגל הופך להתקדמות
+Start with a habit|Начать с привычки|להתחיל מהרגל
+The sanctuary shows today's quests and the character's current progress.|Главный экран показывает сегодняшние задания и текущий прогресс персонажа.|המסך הראשי מציג את המשימות של היום ואת ההתקדמות הנוכחית של הדמות.
+Choose a small quest|Выбрать небольшое задание|לבחור משימה קטנה
+Open the quest board and choose a reading habit in the demo.|Откройте доску заданий и выберите привычку чтения в демо.|פתחו את לוח המשימות ובחרו הרגל קריאה בהדגמה.
+Complete it and receive a reward|Выполнить и получить награду|להשלים ולקבל פרס
+Mark the demo quest complete. The game records the action and shows an achievement.|Отметьте демонстрационное задание выполненным. Игра фиксирует действие и показывает достижение.|סמנו את משימת ההדגמה כהושלמה. המשחק מתעד את הפעולה ומציג הישג.
+See the progress|Увидеть прогресс|לראות את ההתקדמות
+Return to the sanctuary: the completed-quest count and streak now reflect that action.|Вернитесь на главный экран: число выполненных заданий и серия теперь учитывают это действие.|חזרו למסך הראשי: מספר המשימות שהושלמו והרצף כעת משקפים את הפעולה הזו.
+From SQL to the calling code|От SQL к вызывающему коду|מ-SQL לקוד שקורא לו
+Find the procedure|Найти процедуру|למצוא את הפרוצדורה
+Open the SQL catalog and select usp_ImportCertificates in the LegacyShop sample.|Откройте каталог SQL и выберите usp_ImportCertificates в демонстрационном LegacyShop.|פתחו את קטלוג ה-SQL ובחרו ב-usp_ImportCertificates בפרויקט LegacyShop לדוגמה.
+Inspect its callers|Изучить места вызова|לבדוק מאיפה היא נקראת
+The procedure view identifies a C# call site, written tables and an impact note.|На странице процедуры видны место вызова из C#, таблицы, в которые записываются данные, и примечание о влиянии изменений.|עמוד הפרוצדורה מציג נקודת קריאה מ-C#, טבלאות שאליהן נכתבים נתונים והערה על השפעת השינוי.
+Follow the C# method|Перейти к методу C#|לעבור למתודה ב-C#
+Open ImportBatch to see its file, incoming calls and link back to the SQL procedure.|Откройте ImportBatch, чтобы увидеть файл метода, входящие вызовы и ссылку на SQL-процедуру.|פתחו את ImportBatch כדי לראות את הקובץ שלו, קריאות נכנסות וקישור חזרה לפרוצדורת ה-SQL.
+Explore the dependency map|Изучить карту зависимостей|לחקור את מפת התלויות
+The focused graph connects the method, procedure, controller and background service.|Граф выбранного узла связывает метод, процедуру, контроллер и фоновый сервис.|הגרף הממוקד מחבר בין המתודה, הפרוצדורה, הקונטרולר ושירות הרקע.
+
+Online CV|CV онлайн|קורות חיים באתר
+Curriculum vitae|Резюме|קורות חיים
+Full-stack .NET developer · Tel Aviv, Israel|Full-stack .NET-разработчица · Тель-Авив, Израиль|מפתחת Full-stack ב-.NET · תל אביב, ישראל
+Full-stack developer across public-sector, financial-services and enterprise web projects. Owned features from requirements through deployment, connecting C# services, SQL data and usable interfaces.|Full-stack разработчица с опытом в веб-проектах государственного, финансового и корпоративного сектора. Отвечала за функции от требований до развёртывания, связывая сервисы C#, данные SQL и удобные интерфейсы.|מפתחת Full-stack עם ניסיון בפרויקטי ווב במגזר הציבורי, בשירותים פיננסיים ובארגונים. הייתי אחראית על פיצ׳רים משלב הדרישות ועד לפריסה, תוך חיבור בין שירותי C#, נתוני SQL וממשקים נוחים לשימוש.
+Technical skills|Технические навыки|כישורים טכניים
+Frontend|Фронтенд|צד לקוח
+CMS|CMS|CMS
+Full Stack Developer — eWave Online|Full-stack разработчица — eWave Online|מפתחת Full-stack — eWave Online
+Independently developed a client back-office dashboard across SQL, server-side logic, automation and UI.|Самостоятельно разработала клиентский back-office дашборд: SQL, серверную логику, автоматизацию и интерфейс.|פיתחתי באופן עצמאי דשבורד Back-office ללקוח, כולל SQL, לוגיקה בצד השרת, אוטומציה וממשק משתמש.
+Rewrote legacy stored procedures, reorganized API calls and automated manual operations, jobs and migrations.|Переписала устаревшие хранимые процедуры, упорядочила вызовы API и автоматизировала ручные операции, задания и миграции.|כתבתי מחדש פרוצדורות שמורות ותיקות, ארגנתי מחדש קריאות API והפכתי פעולות ידניות, משימות ומיגרציות לאוטומטיות.
+Delivered Hebrew and English production features on Umbraco and ASP.NET platforms, including purchases, certifications, training enrollment, document downloads and search.|Разработала функции на иврите и английском для рабочих систем на Umbraco и ASP.NET: покупки, сертификацию, запись на обучение, скачивание документов и поиск.|פיתחתי פיצ׳רים בעברית ובאנגלית למערכות פעילות על גבי Umbraco ו-ASP.NET, כולל רכישות, הסמכות, הרשמה להכשרות, הורדת מסמכים וחיפוש.
+Implemented REST APIs and service-layer business logic. Worked with EF Core and EF6 and investigated legacy data-integrity issues.|Реализовала REST API и бизнес-логику сервисного слоя. Работала с EF Core и EF6, исследовала проблемы целостности данных в старых системах.|מימשתי ממשקי REST API ולוגיקה עסקית בשכבת השירותים. עבדתי עם EF Core ו-EF6 ובדקתי בעיות בשלמות הנתונים במערכות ותיקות.
+Integrated payments, identity, training and CRM APIs, email and SMS services, with authentication, error mapping and data transformation.|Подключала API платёжных систем, идентификации, обучения и CRM, а также почтовые и SMS-сервисы — с аутентификацией, сопоставлением ошибок и преобразованием данных.|שילבתי ממשקי API לתשלומים, לניהול זהויות, להכשרות ול-CRM, לצד שירותי אימייל ו-SMS, כולל אימות, מיפוי שגיאות והמרת נתונים.
+Customized Umbraco templates, Forms and content workflows, connecting backend services to Razor and JavaScript interfaces.|Настраивала шаблоны Umbraco, Forms и процессы работы с содержимым, связывая серверные сервисы с интерфейсами на Razor и JavaScript.|התאמתי תבניות Umbraco, טפסי Forms ותהליכי עבודה עם תוכן, וחיברתי שירותי צד שרת לממשקים ב-Razor וב-JavaScript.
+Education|Образование|השכלה
+Software Development Program — Sela College|Программа разработки ПО — Sela College|תוכנית לפיתוח תוכנה — Sela College
+Full-stack development · Ramat Gan · 2023–2024|Full-stack разработка · Рамат-Ган · 2023–2024|פיתוח Full-stack · רמת גן · 2023–2024
+Military service|Военная служба|שירות צבאי
+Noncommissioned Officer — International Cooperation Division, IDF|Военнослужащая сержантского состава — подразделение международного сотрудничества, ЦАХАЛ|מש״קית — שיתוף פעולה בינלאומי, צה״ל
+April 2021 – August 2023|Апрель 2021 — август 2023|אפריל 2021 – אוגוסט 2023
+Coordinated international visits and events, prepared briefings and provided live and document translation. Supported translation for Ukrainian refugees through Pikud Haoref in 2022.|Координировала международные визиты и мероприятия, готовила брифинги, выполняла устный и письменный перевод. В 2022 году помогала с переводом для украинских беженцев через Пикуд ха-Ореф.|תיאמתי ביקורים ואירועים בין־לאומיים, הכנתי תדריכים וסיפקתי תרגום בעל פה ובכתב. בשנת 2022 סייעתי בתרגום לפליטים מאוקראינה במסגרת פיקוד העורף.
+Languages|Языки|שפות
+CV · Sofia Museichuk|CV · София Мусейчук|קורות חיים · סופיה מוסייצ׳וק
+Professional experience, skills and education of Sofia Museichuk, full-stack .NET developer.|Профессиональный опыт, навыки и образование Софии Мусейчук, full-stack .NET-разработчицы.|הניסיון המקצועי, הכישורים וההשכלה של סופיה מוסייצ׳וק, מפתחת Full-stack ב-.NET.
+Read CV online|Читать CV онлайн|לקרוא קורות חיים באתר
+More project screens|Другие экраны проекта|מסכים נוספים מהפרויקט

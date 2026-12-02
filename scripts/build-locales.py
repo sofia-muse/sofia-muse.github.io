@@ -99,6 +99,7 @@ for page in pages:
         'bench':['bench-character.js','bench-character.css'],
         'city':['city-motion.js'],
         'story':['story-motion.js'],
+        'walkthrough':['project-walkthrough.js'],
         'freelance':['freelance.js']
     }
     for feature,names in assets.items():
@@ -140,7 +141,7 @@ for page in pages:
         canonical = 'https://sofia-muse.github.io' + localized(lang, route)
         urls.append(canonical)
         source = re.sub(r'(<link rel="alternate" hreflang="([^"]+)" href=")[^"]*', lambda m: m[1]+'https://sofia-muse.github.io'+localized('en' if m[2]=='x-default' else m[2],route), source)
-        source = re.sub(r'href="(/(?:projects/(?:[^/]+/)?|about/|contact/|privacy/|accessibility/))([?#][^"]*)?"',lambda m:'href="'+localized(lang,m[1])+(m[2] or '')+'"',source)
+        source = re.sub(r'href="(/(?:projects/(?:[^/]+/)?|about/|contact/|privacy/|accessibility/|cv/))([?#][^"]*)?"',lambda m:'href="'+localized(lang,m[1])+(m[2] or '')+'"',source)
         source = source.replace('href="/"','href="'+localized(lang,'/')+'"').replace('href="/#services"','href="'+localized(lang,'/')+'#services"')
         source = re.sub(r'(<a href=")[^"]*(" hreflang="(en|uk|ru|he)" lang=)', lambda m: m[1]+localized(m[3],route)+m[2], source)
         source = source.replace('</head>', f'  <link rel="canonical" href="{canonical}">\n  <meta property="og:url" content="{canonical}">\n</head>')
@@ -174,5 +175,5 @@ dictionary = json.dumps(translations, ensure_ascii=False)
 (ROOT / 'locales.js').write_text("'use strict';\n(() => {\n const dictionaries = " + dictionary + ";\n const dictionary = dictionaries[document.documentElement.lang] || {};\n window.portfolioI18n = {t: text => dictionary[text] || text};\n document.querySelectorAll('[data-language]').forEach(link => link.addEventListener('click', () => {\n  const destination = new URL(link.href);\n  destination.hash = window.location.hash;\n  link.href = destination.href;\n }));\n})();\n", encoding="utf-8")
 (ROOT/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+url+'</loc></url>' for url in urls)+'</urlset>',encoding='utf-8')
 legacy.update({'work':'/projects/#work','about':'/about/#about','contact':'/contact/#contact','services':'/#services','notes':'/projects/#work','skills':'/#services','skill-insight':'/#services','skills-map':'/#services','project-feedback':'/#project-feedback','production-platforms':'/projects/client-dashboard/'})
-(ROOT/'legacy-anchors.js').write_text("'use strict';(()=>{const routes="+json.dumps(legacy)+";function redirect(){const id=decodeURIComponent(location.hash.slice(1));if(!id||document.getElementById(id)||!routes[id])return;const lang=document.documentElement.lang;const route=routes[id];const target=new URL((lang==='en'?'':'/'+lang)+route+(route.includes('#')?'':'#'+encodeURIComponent(id)),location.href);const theme=document.documentElement.dataset.themePreference;if(theme==='day'||theme==='night')target.searchParams.set('theme',theme);location.replace(target.href);}redirect();addEventListener('hashchange',redirect);})();",encoding='utf-8')
+(ROOT/'legacy-anchors.js').write_text("'use strict';(()=>{const routes="+json.dumps(legacy)+";function redirect(){let id;try{id=decodeURIComponent(location.hash.slice(1));}catch{return;}if(!id||document.getElementById(id)||!routes[id])return;const lang=document.documentElement.lang;const route=routes[id];const target=new URL((lang==='en'?'':'/'+lang)+route+(route.includes('#')?'':'#'+encodeURIComponent(id)),location.href);const theme=document.documentElement.dataset.themePreference;if(theme==='day'||theme==='night')target.searchParams.set('theme',theme);location.replace(target.href);}redirect();addEventListener('hashchange',redirect);})();",encoding='utf-8')
 print(f'Generated {len(urls)} localized pages and sitemap.')

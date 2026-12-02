@@ -22,8 +22,9 @@
   <script src="/preferences.js?v=organized-40"></script>
   <script src="/language-switcher.js" defer></script>
   <script src="/locales.js" defer></script>
-  <script src="/site-common.js?v=identity-20261122" defer></script>
-  <script src="/legacy-anchors.js?v=pages-52" defer></script>
+  <script src="/site-common.js?v=hash-guard-20261202" defer></script>
+  <script src="/legacy-anchors.js?v=hash-guard-20261202" defer></script>
+
 
 
 
@@ -47,6 +48,7 @@
 
 
   <script src="/theme.js?v=organized-40" defer></script>
+  <link rel="stylesheet" href="/visitor-refinement.css?v=projects-first-20261202">
   <link rel="canonical" href="https://sofia-muse.github.io/ru/projects/mikhtav/">
   <meta property="og:url" content="https://sofia-muse.github.io/ru/projects/mikhtav/">
 </head>
@@ -78,7 +80,7 @@
  <section class="case-section"><h2>Задача</h2><p>Помочь тем, кому трудно читать бюрократические письма на иврите: определить тип письма, понять разделы и дальнейшие действия.</p></section>
  <section class="case-section"><h2>Моя роль</h2><p>Личный full-stack проект: интерфейс на React, многоязычная модель содержимого и многослойный .NET API.</p><p class="service-stack" dir="ltr">React · TypeScript · ASP.NET Core 8 · EF Core · SQL Server · xUnit · Vitest</p></section>
  <section class="case-section"><h2>Решение</h2><p>Выбрать письмо из подготовленного каталога, определить отправителя, прочитать пояснения по разделам и отмечать действия на устройстве.</p><p>Интерфейс поддерживает английский, иврит, русский и украинский, включая RTL. Исходные заголовки на иврите видны рядом с объяснением.</p><p>Сервисный слой выбирает нужный язык и использует английский для недостающих текстов. Это подготовленный справочник, без сканирования документов.</p></section>
- <section class="case-section"><h2>Посмотреть в действии</h2><figure class="case-screen"><a data-gallery href="/assets/cases/mikhtav-letter-2026-11.jpg" data-caption="Mikhtav: пояснение письма и список действий на устройстве, снимок от 7 ноября 2026. Это более ранняя демонстрация, без подтверждения работающего API сейчас."><img src="/assets/cases/mikhtav-letter-2026-11.jpg" alt="Mikhtav: пояснение письма и список действий на устройстве, снимок от 7 ноября 2026. Это более ранняя демонстрация, без подтверждения работающего API сейчас." width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>Письмо на иврите, понятное объяснение и список следующих действий.</figcaption></figure></section>
+ <section class="case-section project-reflection"><h2>Одно из решений в проекте</h2><p>Я оставила исходные названия разделов на иврите рядом с объяснениями и добавила подстановку другого языка, если перевод отсутствует. Интерфейс и модель содержимого должны работать вместе.</p></section><section class="case-section"><h2>Посмотреть в действии</h2><figure class="case-screen"><a data-gallery href="/assets/cases/mikhtav-letter-2026-11.jpg" data-caption="Mikhtav: пояснение письма и список действий на устройстве, снимок от 7 ноября 2026. Это более ранняя демонстрация, без подтверждения работающего API сейчас."><img src="/assets/cases/mikhtav-letter-2026-11.jpg" alt="Mikhtav: пояснение письма и список действий на устройстве, снимок от 7 ноября 2026. Это более ранняя демонстрация, без подтверждения работающего API сейчас." width="1280" height="720" loading="lazy" decoding="async"></a><figcaption>Письмо на иврите, понятное объяснение и список следующих действий.</figcaption></figure></section>
  <section class="case-section"><h2>Подтверждения и ограничения</h2><p>Фронтенд размещён в Vercel. При проверке 21 ноября 2026 каталог не смог подключиться к API, поэтому я не предлагаю его здесь как рабочее онлайн-демо.</p><p>Скриншот показывает ранее работавший интерфейс. Полный перевод содержимого на украинский ещё не завершён; недостающие тексты могут отображаться на английском.</p><p>Проект содержит справочные объяснения, без индивидуальных юридических, налоговых или иммиграционных консультаций.</p></section>
  <a class="project-action" href="https://github.com/sofia-muse/mikhtav" target="_blank" rel="noopener noreferrer">Посмотреть репозиторий</a>
 </article>
@@ -87,7 +89,7 @@
     <div class="footer-grid">
       <div class="footer-identity"><a class="wordmark" dir="ltr" href="/ru/" aria-label="София Мусейчук, главная"><svg class="brand-symbol" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 52" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 22C3 22 3 7 12 4C21 1 29 8 22 14M14 22H48L55 29L48 46H18L8 27ZM55 29H66M66 29L73 22H109L112 27L102 46H74Z"/></svg></a><p class="footer-name" dir="ltr">Sofia Museichuk</p><p>Full-stack разработчик</p></div>
       <div class="footer-group"><h2>Разделы</h2><nav aria-label="Навигация внизу сайта"><a href="/ru/#services">Услуги</a><a href="/ru/projects/#work">Проекты</a><a href="/ru/about/#about">Обо мне</a><a href="/ru/contact/#contact">Контакты</a></nav></div>
-      <div class="footer-group"><h2>Связь</h2><a href="mailto:sofia.museichuk@gmail.com">Написать</a><a href="https://www.linkedin.com/in/sofia-museichuk/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/sofia-muse" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/Sofia-Museichuk-CV.pdf" download>Скачать CV</a></div>
+      <div class="footer-group"><h2>Связь</h2><a href="mailto:sofia.museichuk@gmail.com">Написать</a><a href="https://www.linkedin.com/in/sofia-museichuk/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/sofia-muse" target="_blank" rel="noopener noreferrer">GitHub</a><a href="/ru/cv/">Читать CV онлайн</a></div>
     </div>
     <div class="footer-policies"><a href="/ru/privacy/">Политика конфиденциальности</a><a href="/ru/accessibility/">Декларация доступности</a></div><div class="footer-bottom"><p>© <span id="year">2026</span> <bdi dir="ltr">Sofia Museichuk</bdi></p><button type="button" id="cookie-settings" class="cookie-settings" data-cookie-settings aria-haspopup="dialog" aria-controls="cookie-dialog" hidden>Настройки cookie</button><a class="back-top" href="#main">Наверх</a></div>
   </footer>

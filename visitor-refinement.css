@@ -87,4 +87,14 @@
  html[data-theme=day] .bench-character{--bench-cast-opacity:.28}
  @media(max-width:760px){.primary-page .about-section.grounded-scene::before{background-size:100% 100%,auto var(--ground-image-height);background-position:center top,center var(--ground-image-y)}}
 
+ .game-spotlight{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px;align-items:center;margin-block:0 40px;padding-block:24px;border-block:1px solid var(--line)}
+ .game-spotlight h3{font-size:1.75rem;line-height:1.2;margin-block:8px 16px}
+ .game-spotlight-lead{font-size:1.125rem;color:var(--ink);margin-block-end:12px}
+ .game-spotlight p{max-inline-size:60ch;line-height:1.65}
+ .game-spotlight .project-demo-note{font-size:.8125rem;color:var(--muted);margin-block-start:12px}
+ .game-spotlight .project-links{margin-block-start:20px}
+ .game-spotlight .showcase-screen{margin:0}
+ .game-spotlight .showcase-screen img{max-block-size:none;height:auto}
+ @media(max-width:900px){.game-spotlight{grid-template-columns:1fr;gap:24px}}
+
 }

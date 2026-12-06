@@ -104,5 +104,14 @@
     "title": "CV · Sofia Museichuk",
     "description": "Professional experience, skills and education of Sofia Museichuk, full-stack .NET developer.",
     "features": []
+  },
+  {
+    "route": "/projects/blackout-shift/",
+    "template": "pages/blackout-shift.en.html",
+    "title": "Blackout Shift · Sofia Museichuk",
+    "description": "A turn-based emergency dispatch game with deterministic replays and an offline strategy comparison.",
+    "features": [
+      "gallery"
+    ]
   }
 ]

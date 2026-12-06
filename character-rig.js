@@ -42,9 +42,15 @@ export async function mount(host,kind){
   return node('use',{href:texture(part),mask:'url(#'+themeMasks[part]+')',...attrs},parent);
  }
  if(kind==='desk'){
-  const floor=node('filter',{id:id+'-floor',x:'-30%',y:'-100%',width:'160%',height:'300%'},defs);
-  node('feGaussianBlur',{stdDeviation:8},floor);
-  node('ellipse',{cx:300,cy:821,rx:250,ry:31,fill:'#06121d',opacity:.27,filter:'url(#'+id+'-floor)'},svg);
+  const floor=node('filter',{id:id+'-floor',x:'-30%',y:'-150%',width:'160%',height:'400%'},defs);
+  node('feGaussianBlur',{stdDeviation:9},floor);
+  const contact=node('filter',{id:id+'-desk-contact',x:'-40%',y:'-150%',width:'180%',height:'400%'},defs);
+  node('feGaussianBlur',{stdDeviation:1.4},contact);
+  const shadows=group('desk-ground');
+  node('ellipse',{cx:306,cy:839,rx:286,ry:39,fill:'#020912',opacity:.42,filter:'url(#'+id+'-floor)',style:'opacity:var(--desk-cast-opacity,.42)'},shadows);
+  for(const [cx,cy,rx,ry] of [[22,791,24,5],[154,770,21,4],[227,822,26,5],[376,801,22,4],[561,838,37,7],[347,877,62,8],[489,862,58,7]]){
+   node('ellipse',{cx,cy,rx,ry,fill:'#020912',opacity:.78,filter:'url(#'+id+'-desk-contact)'},shadows);
+  }
  }
  if(kind==='bench'){
   // The old cutout ended both bench supports at y746, above the boot/floor.
@@ -55,8 +61,8 @@ export async function mount(host,kind){
   const contact=node('filter',{id:id+'-bench-contact',x:'-40%',y:'-150%',width:'180%',height:'400%'},defs);
   node('feGaussianBlur',{stdDeviation:1.5},contact);
   const shadows=group('bench-ground');
-  node('path',{d:'M-51 799Q300 777 652 799L695 832Q350 863 -6 832Z',fill:'#030d18',opacity:.24,filter:'url(#'+id+'-bench-ground)',style:'opacity:var(--bench-cast-opacity,.24)'},shadows);
-  node('ellipse',{cx:300,cy:807,rx:330,ry:21,opacity:.29,fill:'#030d18',filter:'url(#'+id+'-bench-ground)'},shadows);
+  node('path',{d:'M-51 808Q300 796 652 808L688 856Q350 895 -12 856Z',fill:'#030d18',opacity:.42,filter:'url(#'+id+'-bench-ground)',style:'opacity:var(--bench-cast-opacity,.42)'},shadows);
+  node('ellipse',{cx:300,cy:816,rx:330,ry:18,opacity:.4,fill:'#030d18',filter:'url(#'+id+'-bench-ground)'},shadows);
   for(const [cx,cy,rx,ry,opacity] of [[-28,810,27,5,.82],[628,810,27,5,.82],[348,872,49,7,.6]]){
    node('ellipse',{cx,cy,rx,ry,opacity,fill:'#020b12',filter:'url(#'+id+'-bench-contact)'},shadows);
   }

@@ -3,7 +3,6 @@
  .primary-page>.work-section.section{padding-block-start:32px}
  .primary-page:has(.desk-reading-scene) .work-intro{min-height:450px;grid-template-columns:minmax(0,1fr) 300px;align-items:center;gap:40px;margin-block-end:24px}
  .work-intro>.desk-reading-figure{display:block;width:300px;justify-self:end;position:relative}
- .work-intro>.desk-reading-figure::before{content:"";position:absolute;inset:auto 8% -5px;height:26px;border-radius:50%;background:#0008;filter:blur(10px);z-index:-1}
  .work-intro>.section-heading h1{font-size:clamp(1.875rem,3.5vw,2.75rem);line-height:1.2;margin-block-end:12px}
  .work-intro>.section-heading .eyebrow{margin-block-end:10px}
  .work-intro .project-jump-links{gap:8px 24px;margin-block-start:12px}
@@ -80,5 +79,12 @@
   .showcase-copy>.project-availability,.showcase-copy>h3,.showcase-copy>.card-summary,.showcase-card>.showcase-screen,.showcase-card>.project-demo-note,.showcase-card>.project-links{margin-block:0}
  }
  @media(max-width:900px){.showcase-card{grid-row:auto;grid-template-rows:none}.showcase-copy{display:block}.showcase-copy>h3{margin-block:8px 12px}.showcase-card>.showcase-screen{margin-block-start:20px}}
+
+ /* Ground registration follows the furniture, not the paragraph/heading height. */
+ .primary-page.grounded-scene:has(.desk-reading-scene)::before{height:var(--ground-scene-height);max-height:none;background-size:100% 100%,100% 100%,auto var(--ground-image-height);background-position:center top,center top,center var(--ground-image-y);background-repeat:no-repeat}
+ .primary-page .about-section.grounded-scene::before{height:var(--ground-scene-height);max-height:none;background-size:100% 100%,100% 100%,100% 100%,auto var(--ground-image-height);background-position:center top,center top,center top,center var(--ground-image-y);background-repeat:no-repeat}
+ html[data-theme=day] .desk-reading-scene{--desk-cast-opacity:.28}
+ html[data-theme=day] .bench-character{--bench-cast-opacity:.28}
+ @media(max-width:760px){.primary-page .about-section.grounded-scene::before{background-size:100% 100%,auto var(--ground-image-height);background-position:center top,center var(--ground-image-y)}}
 
 }

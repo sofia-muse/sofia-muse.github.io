@@ -206,3 +206,11 @@ The compact floating office figure has been removed from the introduction. The s
 ### Keep the office figure in the introduction
 
 Per Sofia's correction, the character remains in the original office introduction, enlarged from 112 to 300 px (220 px on mobile). The additional scene below the projects is removed. Shared card rows are retained, with an explicit single-column card grid to prevent legacy internal columns from placing the title beside the status.
+
+## Furniture grounding — 6 December 2026
+
+About and Projects keep their existing characters, poses, sizes and locations. `scene-grounding.js`, loaded only by the two scene entry points, registers the park paving/office floor against the actual furniture contacts. It accounts for the bench SVG's letterboxing and recalculates after responsive layout, translated heading height and font-size changes. It uses ResizeObserver and a single coalesced frame on layout changes, without an animation loop, storage or external libraries. Existing static backgrounds remain the fallback.
+
+The bench's rear supports and front shoe now cast separate tight contact shadows plus a softer cast shadow. Office wheels, tabletop support and shoes have individual contact shadows; the old detached CSS ellipse was removed. Day shadows use a lighter opacity. Character motions and the rooftop scene are unchanged.
+
+Validation: 48 generated pages pass the site checker; ten Node suites including the new layout-registration regression pass, with syntax and whitespace checks. Browser checks cover 64 distinct combinations (About/Projects, four languages, both themes, 320/390/768/1440 px) with no overflow and successful floor registration. Additional 150% text checks cover mobile About and Projects. Visual checks include the mobile night park, desktop RTL day park and day/night office. Evidence is outside the public repository in `../../outputs/grounding-2026-12-06/`.
